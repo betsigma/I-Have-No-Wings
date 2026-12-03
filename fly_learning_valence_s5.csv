@@ -1,0 +1,401 @@
+version,pairings,trial,accuracy
+"Real fly, untrained L1 + dopamine (random split)",1,0,70.0
+"Real fly, untrained L1 + dopamine (real valence)",1,0,64.5
+"Real fly, untrained L1 + standard ML",1,0,87.5
+"Shuffled fly, untrained L1 + dopamine (random split)",1,0,74.0
+"Shuffled fly, untrained L1 + dopamine (real valence)",1,0,76.5
+"Shuffled fly, untrained L1 + standard ML",1,0,84.5
+"Even wiring, untrained L1 + dopamine (random split)",1,0,76.0
+"Even wiring, untrained L1 + dopamine (real valence)",1,0,71.5
+"Even wiring, untrained L1 + standard ML",1,0,86.0
+No fly: standard ML on raw smells,1,0,78.5
+"Real fly, untrained L1 + dopamine (random split)",3,0,65.5
+"Real fly, untrained L1 + dopamine (real valence)",3,0,79.5
+"Real fly, untrained L1 + standard ML",3,0,99.0
+"Shuffled fly, untrained L1 + dopamine (random split)",3,0,84.0
+"Shuffled fly, untrained L1 + dopamine (real valence)",3,0,86.5
+"Shuffled fly, untrained L1 + standard ML",3,0,95.5
+"Even wiring, untrained L1 + dopamine (random split)",3,0,84.0
+"Even wiring, untrained L1 + dopamine (real valence)",3,0,85.0
+"Even wiring, untrained L1 + standard ML",3,0,96.5
+No fly: standard ML on raw smells,3,0,81.0
+"Real fly, untrained L1 + dopamine (random split)",1,1,88.5
+"Real fly, untrained L1 + dopamine (real valence)",1,1,85.5
+"Real fly, untrained L1 + standard ML",1,1,95.0
+"Shuffled fly, untrained L1 + dopamine (random split)",1,1,84.0
+"Shuffled fly, untrained L1 + dopamine (real valence)",1,1,80.5
+"Shuffled fly, untrained L1 + standard ML",1,1,92.5
+"Even wiring, untrained L1 + dopamine (random split)",1,1,82.5
+"Even wiring, untrained L1 + dopamine (real valence)",1,1,69.5
+"Even wiring, untrained L1 + standard ML",1,1,93.0
+No fly: standard ML on raw smells,1,1,86.5
+"Real fly, untrained L1 + dopamine (random split)",3,1,88.5
+"Real fly, untrained L1 + dopamine (real valence)",3,1,89.0
+"Real fly, untrained L1 + standard ML",3,1,94.5
+"Shuffled fly, untrained L1 + dopamine (random split)",3,1,88.5
+"Shuffled fly, untrained L1 + dopamine (real valence)",3,1,86.5
+"Shuffled fly, untrained L1 + standard ML",3,1,95.0
+"Even wiring, untrained L1 + dopamine (random split)",3,1,86.5
+"Even wiring, untrained L1 + dopamine (real valence)",3,1,88.5
+"Even wiring, untrained L1 + standard ML",3,1,97.5
+No fly: standard ML on raw smells,3,1,79.5
+"Real fly, untrained L1 + dopamine (random split)",1,2,66.5
+"Real fly, untrained L1 + dopamine (real valence)",1,2,78.0
+"Real fly, untrained L1 + standard ML",1,2,92.0
+"Shuffled fly, untrained L1 + dopamine (random split)",1,2,66.5
+"Shuffled fly, untrained L1 + dopamine (real valence)",1,2,84.5
+"Shuffled fly, untrained L1 + standard ML",1,2,91.5
+"Even wiring, untrained L1 + dopamine (random split)",1,2,56.5
+"Even wiring, untrained L1 + dopamine (real valence)",1,2,87.0
+"Even wiring, untrained L1 + standard ML",1,2,93.0
+No fly: standard ML on raw smells,1,2,73.5
+"Real fly, untrained L1 + dopamine (random split)",3,2,68.5
+"Real fly, untrained L1 + dopamine (real valence)",3,2,90.0
+"Real fly, untrained L1 + standard ML",3,2,99.0
+"Shuffled fly, untrained L1 + dopamine (random split)",3,2,74.5
+"Shuffled fly, untrained L1 + dopamine (real valence)",3,2,90.0
+"Shuffled fly, untrained L1 + standard ML",3,2,94.5
+"Even wiring, untrained L1 + dopamine (random split)",3,2,68.0
+"Even wiring, untrained L1 + dopamine (real valence)",3,2,85.0
+"Even wiring, untrained L1 + standard ML",3,2,92.0
+No fly: standard ML on raw smells,3,2,80.5
+"Real fly, untrained L1 + dopamine (random split)",1,3,81.5
+"Real fly, untrained L1 + dopamine (real valence)",1,3,87.0
+"Real fly, untrained L1 + standard ML",1,3,96.0
+"Shuffled fly, untrained L1 + dopamine (random split)",1,3,83.0
+"Shuffled fly, untrained L1 + dopamine (real valence)",1,3,84.0
+"Shuffled fly, untrained L1 + standard ML",1,3,95.5
+"Even wiring, untrained L1 + dopamine (random split)",1,3,82.0
+"Even wiring, untrained L1 + dopamine (real valence)",1,3,83.5
+"Even wiring, untrained L1 + standard ML",1,3,93.5
+No fly: standard ML on raw smells,1,3,77.5
+"Real fly, untrained L1 + dopamine (random split)",3,3,84.5
+"Real fly, untrained L1 + dopamine (real valence)",3,3,88.5
+"Real fly, untrained L1 + standard ML",3,3,98.5
+"Shuffled fly, untrained L1 + dopamine (random split)",3,3,85.5
+"Shuffled fly, untrained L1 + dopamine (real valence)",3,3,87.5
+"Shuffled fly, untrained L1 + standard ML",3,3,98.0
+"Even wiring, untrained L1 + dopamine (random split)",3,3,81.5
+"Even wiring, untrained L1 + dopamine (real valence)",3,3,82.5
+"Even wiring, untrained L1 + standard ML",3,3,95.5
+No fly: standard ML on raw smells,3,3,88.5
+"Real fly, untrained L1 + dopamine (random split)",1,4,70.5
+"Real fly, untrained L1 + dopamine (real valence)",1,4,76.5
+"Real fly, untrained L1 + standard ML",1,4,88.5
+"Shuffled fly, untrained L1 + dopamine (random split)",1,4,77.0
+"Shuffled fly, untrained L1 + dopamine (real valence)",1,4,80.0
+"Shuffled fly, untrained L1 + standard ML",1,4,86.0
+"Even wiring, untrained L1 + dopamine (random split)",1,4,67.0
+"Even wiring, untrained L1 + dopamine (real valence)",1,4,67.0
+"Even wiring, untrained L1 + standard ML",1,4,84.5
+No fly: standard ML on raw smells,1,4,78.5
+"Real fly, untrained L1 + dopamine (random split)",3,4,79.5
+"Real fly, untrained L1 + dopamine (real valence)",3,4,83.5
+"Real fly, untrained L1 + standard ML",3,4,91.5
+"Shuffled fly, untrained L1 + dopamine (random split)",3,4,85.0
+"Shuffled fly, untrained L1 + dopamine (real valence)",3,4,84.0
+"Shuffled fly, untrained L1 + standard ML",3,4,94.0
+"Even wiring, untrained L1 + dopamine (random split)",3,4,84.5
+"Even wiring, untrained L1 + dopamine (real valence)",3,4,81.0
+"Even wiring, untrained L1 + standard ML",3,4,92.0
+No fly: standard ML on raw smells,3,4,80.0
+"Real fly, untrained L1 + dopamine (random split)",1,5,79.0
+"Real fly, untrained L1 + dopamine (real valence)",1,5,82.5
+"Real fly, untrained L1 + standard ML",1,5,88.5
+"Shuffled fly, untrained L1 + dopamine (random split)",1,5,74.0
+"Shuffled fly, untrained L1 + dopamine (real valence)",1,5,80.5
+"Shuffled fly, untrained L1 + standard ML",1,5,86.5
+"Even wiring, untrained L1 + dopamine (random split)",1,5,84.0
+"Even wiring, untrained L1 + dopamine (real valence)",1,5,84.0
+"Even wiring, untrained L1 + standard ML",1,5,90.0
+No fly: standard ML on raw smells,1,5,83.5
+"Real fly, untrained L1 + dopamine (random split)",3,5,80.5
+"Real fly, untrained L1 + dopamine (real valence)",3,5,83.5
+"Real fly, untrained L1 + standard ML",3,5,97.5
+"Shuffled fly, untrained L1 + dopamine (random split)",3,5,79.5
+"Shuffled fly, untrained L1 + dopamine (real valence)",3,5,84.5
+"Shuffled fly, untrained L1 + standard ML",3,5,94.0
+"Even wiring, untrained L1 + dopamine (random split)",3,5,89.0
+"Even wiring, untrained L1 + dopamine (real valence)",3,5,86.5
+"Even wiring, untrained L1 + standard ML",3,5,93.5
+No fly: standard ML on raw smells,3,5,85.0
+"Real fly, untrained L1 + dopamine (random split)",1,6,76.5
+"Real fly, untrained L1 + dopamine (real valence)",1,6,78.5
+"Real fly, untrained L1 + standard ML",1,6,87.0
+"Shuffled fly, untrained L1 + dopamine (random split)",1,6,80.5
+"Shuffled fly, untrained L1 + dopamine (real valence)",1,6,81.0
+"Shuffled fly, untrained L1 + standard ML",1,6,86.5
+"Even wiring, untrained L1 + dopamine (random split)",1,6,77.0
+"Even wiring, untrained L1 + dopamine (real valence)",1,6,77.5
+"Even wiring, untrained L1 + standard ML",1,6,87.0
+No fly: standard ML on raw smells,1,6,79.5
+"Real fly, untrained L1 + dopamine (random split)",3,6,78.5
+"Real fly, untrained L1 + dopamine (real valence)",3,6,77.0
+"Real fly, untrained L1 + standard ML",3,6,86.5
+"Shuffled fly, untrained L1 + dopamine (random split)",3,6,78.5
+"Shuffled fly, untrained L1 + dopamine (real valence)",3,6,80.0
+"Shuffled fly, untrained L1 + standard ML",3,6,86.5
+"Even wiring, untrained L1 + dopamine (random split)",3,6,77.0
+"Even wiring, untrained L1 + dopamine (real valence)",3,6,78.0
+"Even wiring, untrained L1 + standard ML",3,6,86.5
+No fly: standard ML on raw smells,3,6,81.5
+"Real fly, untrained L1 + dopamine (random split)",1,7,74.0
+"Real fly, untrained L1 + dopamine (real valence)",1,7,75.0
+"Real fly, untrained L1 + standard ML",1,7,87.0
+"Shuffled fly, untrained L1 + dopamine (random split)",1,7,85.5
+"Shuffled fly, untrained L1 + dopamine (real valence)",1,7,75.5
+"Shuffled fly, untrained L1 + standard ML",1,7,93.0
+"Even wiring, untrained L1 + dopamine (random split)",1,7,75.5
+"Even wiring, untrained L1 + dopamine (real valence)",1,7,78.5
+"Even wiring, untrained L1 + standard ML",1,7,86.5
+No fly: standard ML on raw smells,1,7,79.0
+"Real fly, untrained L1 + dopamine (random split)",3,7,78.0
+"Real fly, untrained L1 + dopamine (real valence)",3,7,87.5
+"Real fly, untrained L1 + standard ML",3,7,98.0
+"Shuffled fly, untrained L1 + dopamine (random split)",3,7,86.0
+"Shuffled fly, untrained L1 + dopamine (real valence)",3,7,85.0
+"Shuffled fly, untrained L1 + standard ML",3,7,94.0
+"Even wiring, untrained L1 + dopamine (random split)",3,7,82.5
+"Even wiring, untrained L1 + dopamine (real valence)",3,7,86.0
+"Even wiring, untrained L1 + standard ML",3,7,94.0
+No fly: standard ML on raw smells,3,7,87.5
+"Real fly, untrained L1 + dopamine (random split)",1,8,77.0
+"Real fly, untrained L1 + dopamine (real valence)",1,8,78.0
+"Real fly, untrained L1 + standard ML",1,8,90.0
+"Shuffled fly, untrained L1 + dopamine (random split)",1,8,76.5
+"Shuffled fly, untrained L1 + dopamine (real valence)",1,8,78.0
+"Shuffled fly, untrained L1 + standard ML",1,8,89.5
+"Even wiring, untrained L1 + dopamine (random split)",1,8,74.5
+"Even wiring, untrained L1 + dopamine (real valence)",1,8,72.5
+"Even wiring, untrained L1 + standard ML",1,8,86.0
+No fly: standard ML on raw smells,1,8,79.5
+"Real fly, untrained L1 + dopamine (random split)",3,8,77.0
+"Real fly, untrained L1 + dopamine (real valence)",3,8,80.0
+"Real fly, untrained L1 + standard ML",3,8,95.0
+"Shuffled fly, untrained L1 + dopamine (random split)",3,8,77.5
+"Shuffled fly, untrained L1 + dopamine (real valence)",3,8,81.0
+"Shuffled fly, untrained L1 + standard ML",3,8,94.5
+"Even wiring, untrained L1 + dopamine (random split)",3,8,78.5
+"Even wiring, untrained L1 + dopamine (real valence)",3,8,81.0
+"Even wiring, untrained L1 + standard ML",3,8,88.5
+No fly: standard ML on raw smells,3,8,83.0
+"Real fly, untrained L1 + dopamine (random split)",1,9,89.0
+"Real fly, untrained L1 + dopamine (real valence)",1,9,86.0
+"Real fly, untrained L1 + standard ML",1,9,93.5
+"Shuffled fly, untrained L1 + dopamine (random split)",1,9,84.5
+"Shuffled fly, untrained L1 + dopamine (real valence)",1,9,87.0
+"Shuffled fly, untrained L1 + standard ML",1,9,93.0
+"Even wiring, untrained L1 + dopamine (random split)",1,9,87.5
+"Even wiring, untrained L1 + dopamine (real valence)",1,9,88.0
+"Even wiring, untrained L1 + standard ML",1,9,94.5
+No fly: standard ML on raw smells,1,9,85.0
+"Real fly, untrained L1 + dopamine (random split)",3,9,86.5
+"Real fly, untrained L1 + dopamine (real valence)",3,9,88.5
+"Real fly, untrained L1 + standard ML",3,9,95.5
+"Shuffled fly, untrained L1 + dopamine (random split)",3,9,87.0
+"Shuffled fly, untrained L1 + dopamine (real valence)",3,9,88.0
+"Shuffled fly, untrained L1 + standard ML",3,9,96.0
+"Even wiring, untrained L1 + dopamine (random split)",3,9,85.0
+"Even wiring, untrained L1 + dopamine (real valence)",3,9,85.5
+"Even wiring, untrained L1 + standard ML",3,9,94.0
+No fly: standard ML on raw smells,3,9,89.0
+"Real fly, untrained L1 + dopamine (random split)",1,10,69.5
+"Real fly, untrained L1 + dopamine (real valence)",1,10,76.5
+"Real fly, untrained L1 + standard ML",1,10,89.0
+"Shuffled fly, untrained L1 + dopamine (random split)",1,10,75.5
+"Shuffled fly, untrained L1 + dopamine (real valence)",1,10,76.5
+"Shuffled fly, untrained L1 + standard ML",1,10,90.0
+"Even wiring, untrained L1 + dopamine (random split)",1,10,67.5
+"Even wiring, untrained L1 + dopamine (real valence)",1,10,81.0
+"Even wiring, untrained L1 + standard ML",1,10,87.0
+No fly: standard ML on raw smells,1,10,74.5
+"Real fly, untrained L1 + dopamine (random split)",3,10,80.5
+"Real fly, untrained L1 + dopamine (real valence)",3,10,84.5
+"Real fly, untrained L1 + standard ML",3,10,94.0
+"Shuffled fly, untrained L1 + dopamine (random split)",3,10,75.0
+"Shuffled fly, untrained L1 + dopamine (real valence)",3,10,87.0
+"Shuffled fly, untrained L1 + standard ML",3,10,94.0
+"Even wiring, untrained L1 + dopamine (random split)",3,10,77.0
+"Even wiring, untrained L1 + dopamine (real valence)",3,10,84.0
+"Even wiring, untrained L1 + standard ML",3,10,90.5
+No fly: standard ML on raw smells,3,10,77.5
+"Real fly, untrained L1 + dopamine (random split)",1,11,59.5
+"Real fly, untrained L1 + dopamine (real valence)",1,11,85.0
+"Real fly, untrained L1 + standard ML",1,11,86.5
+"Shuffled fly, untrained L1 + dopamine (random split)",1,11,50.0
+"Shuffled fly, untrained L1 + dopamine (real valence)",1,11,85.5
+"Shuffled fly, untrained L1 + standard ML",1,11,86.5
+"Even wiring, untrained L1 + dopamine (random split)",1,11,52.5
+"Even wiring, untrained L1 + dopamine (real valence)",1,11,82.5
+"Even wiring, untrained L1 + standard ML",1,11,85.5
+No fly: standard ML on raw smells,1,11,82.5
+"Real fly, untrained L1 + dopamine (random split)",3,11,55.5
+"Real fly, untrained L1 + dopamine (real valence)",3,11,91.0
+"Real fly, untrained L1 + standard ML",3,11,94.0
+"Shuffled fly, untrained L1 + dopamine (random split)",3,11,56.0
+"Shuffled fly, untrained L1 + dopamine (real valence)",3,11,88.0
+"Shuffled fly, untrained L1 + standard ML",3,11,91.5
+"Even wiring, untrained L1 + dopamine (random split)",3,11,53.0
+"Even wiring, untrained L1 + dopamine (real valence)",3,11,84.5
+"Even wiring, untrained L1 + standard ML",3,11,91.5
+No fly: standard ML on raw smells,3,11,88.5
+"Real fly, untrained L1 + dopamine (random split)",1,12,68.0
+"Real fly, untrained L1 + dopamine (real valence)",1,12,75.5
+"Real fly, untrained L1 + standard ML",1,12,94.5
+"Shuffled fly, untrained L1 + dopamine (random split)",1,12,85.5
+"Shuffled fly, untrained L1 + dopamine (real valence)",1,12,80.0
+"Shuffled fly, untrained L1 + standard ML",1,12,96.5
+"Even wiring, untrained L1 + dopamine (random split)",1,12,92.5
+"Even wiring, untrained L1 + dopamine (real valence)",1,12,78.0
+"Even wiring, untrained L1 + standard ML",1,12,94.5
+No fly: standard ML on raw smells,1,12,71.0
+"Real fly, untrained L1 + dopamine (random split)",3,12,82.5
+"Real fly, untrained L1 + dopamine (real valence)",3,12,92.0
+"Real fly, untrained L1 + standard ML",3,12,100.0
+"Shuffled fly, untrained L1 + dopamine (random split)",3,12,90.5
+"Shuffled fly, untrained L1 + dopamine (real valence)",3,12,96.5
+"Shuffled fly, untrained L1 + standard ML",3,12,98.5
+"Even wiring, untrained L1 + dopamine (random split)",3,12,88.0
+"Even wiring, untrained L1 + dopamine (real valence)",3,12,89.5
+"Even wiring, untrained L1 + standard ML",3,12,98.0
+No fly: standard ML on raw smells,3,12,88.0
+"Real fly, untrained L1 + dopamine (random split)",1,13,80.5
+"Real fly, untrained L1 + dopamine (real valence)",1,13,80.5
+"Real fly, untrained L1 + standard ML",1,13,83.0
+"Shuffled fly, untrained L1 + dopamine (random split)",1,13,82.5
+"Shuffled fly, untrained L1 + dopamine (real valence)",1,13,82.5
+"Shuffled fly, untrained L1 + standard ML",1,13,87.0
+"Even wiring, untrained L1 + dopamine (random split)",1,13,84.0
+"Even wiring, untrained L1 + dopamine (real valence)",1,13,84.0
+"Even wiring, untrained L1 + standard ML",1,13,87.0
+No fly: standard ML on raw smells,1,13,78.0
+"Real fly, untrained L1 + dopamine (random split)",3,13,78.5
+"Real fly, untrained L1 + dopamine (real valence)",3,13,81.0
+"Real fly, untrained L1 + standard ML",3,13,92.0
+"Shuffled fly, untrained L1 + dopamine (random split)",3,13,87.5
+"Shuffled fly, untrained L1 + dopamine (real valence)",3,13,89.0
+"Shuffled fly, untrained L1 + standard ML",3,13,95.5
+"Even wiring, untrained L1 + dopamine (random split)",3,13,85.0
+"Even wiring, untrained L1 + dopamine (real valence)",3,13,87.0
+"Even wiring, untrained L1 + standard ML",3,13,92.5
+No fly: standard ML on raw smells,3,13,86.5
+"Real fly, untrained L1 + dopamine (random split)",1,14,79.5
+"Real fly, untrained L1 + dopamine (real valence)",1,14,80.0
+"Real fly, untrained L1 + standard ML",1,14,85.0
+"Shuffled fly, untrained L1 + dopamine (random split)",1,14,83.0
+"Shuffled fly, untrained L1 + dopamine (real valence)",1,14,83.5
+"Shuffled fly, untrained L1 + standard ML",1,14,88.0
+"Even wiring, untrained L1 + dopamine (random split)",1,14,82.5
+"Even wiring, untrained L1 + dopamine (real valence)",1,14,78.0
+"Even wiring, untrained L1 + standard ML",1,14,83.5
+No fly: standard ML on raw smells,1,14,78.5
+"Real fly, untrained L1 + dopamine (random split)",3,14,76.5
+"Real fly, untrained L1 + dopamine (real valence)",3,14,83.5
+"Real fly, untrained L1 + standard ML",3,14,94.5
+"Shuffled fly, untrained L1 + dopamine (random split)",3,14,88.5
+"Shuffled fly, untrained L1 + dopamine (real valence)",3,14,87.0
+"Shuffled fly, untrained L1 + standard ML",3,14,95.5
+"Even wiring, untrained L1 + dopamine (random split)",3,14,80.5
+"Even wiring, untrained L1 + dopamine (real valence)",3,14,79.0
+"Even wiring, untrained L1 + standard ML",3,14,94.5
+No fly: standard ML on raw smells,3,14,80.5
+"Real fly, untrained L1 + dopamine (random split)",1,15,86.5
+"Real fly, untrained L1 + dopamine (real valence)",1,15,78.5
+"Real fly, untrained L1 + standard ML",1,15,97.0
+"Shuffled fly, untrained L1 + dopamine (random split)",1,15,71.5
+"Shuffled fly, untrained L1 + dopamine (real valence)",1,15,73.0
+"Shuffled fly, untrained L1 + standard ML",1,15,94.5
+"Even wiring, untrained L1 + dopamine (random split)",1,15,74.0
+"Even wiring, untrained L1 + dopamine (real valence)",1,15,66.5
+"Even wiring, untrained L1 + standard ML",1,15,89.5
+No fly: standard ML on raw smells,1,15,72.0
+"Real fly, untrained L1 + dopamine (random split)",3,15,88.0
+"Real fly, untrained L1 + dopamine (real valence)",3,15,82.5
+"Real fly, untrained L1 + standard ML",3,15,91.5
+"Shuffled fly, untrained L1 + dopamine (random split)",3,15,80.0
+"Shuffled fly, untrained L1 + dopamine (real valence)",3,15,85.5
+"Shuffled fly, untrained L1 + standard ML",3,15,92.5
+"Even wiring, untrained L1 + dopamine (random split)",3,15,78.5
+"Even wiring, untrained L1 + dopamine (real valence)",3,15,76.0
+"Even wiring, untrained L1 + standard ML",3,15,89.5
+No fly: standard ML on raw smells,3,15,75.5
+"Real fly, untrained L1 + dopamine (random split)",1,16,76.0
+"Real fly, untrained L1 + dopamine (real valence)",1,16,79.5
+"Real fly, untrained L1 + standard ML",1,16,87.5
+"Shuffled fly, untrained L1 + dopamine (random split)",1,16,74.0
+"Shuffled fly, untrained L1 + dopamine (real valence)",1,16,77.0
+"Shuffled fly, untrained L1 + standard ML",1,16,86.0
+"Even wiring, untrained L1 + dopamine (random split)",1,16,78.5
+"Even wiring, untrained L1 + dopamine (real valence)",1,16,76.5
+"Even wiring, untrained L1 + standard ML",1,16,84.5
+No fly: standard ML on raw smells,1,16,76.5
+"Real fly, untrained L1 + dopamine (random split)",3,16,88.0
+"Real fly, untrained L1 + dopamine (real valence)",3,16,81.5
+"Real fly, untrained L1 + standard ML",3,16,94.5
+"Shuffled fly, untrained L1 + dopamine (random split)",3,16,88.5
+"Shuffled fly, untrained L1 + dopamine (real valence)",3,16,88.0
+"Shuffled fly, untrained L1 + standard ML",3,16,95.5
+"Even wiring, untrained L1 + dopamine (random split)",3,16,83.5
+"Even wiring, untrained L1 + dopamine (real valence)",3,16,81.0
+"Even wiring, untrained L1 + standard ML",3,16,95.0
+No fly: standard ML on raw smells,3,16,87.0
+"Real fly, untrained L1 + dopamine (random split)",1,17,72.5
+"Real fly, untrained L1 + dopamine (real valence)",1,17,82.0
+"Real fly, untrained L1 + standard ML",1,17,93.5
+"Shuffled fly, untrained L1 + dopamine (random split)",1,17,71.0
+"Shuffled fly, untrained L1 + dopamine (real valence)",1,17,79.5
+"Shuffled fly, untrained L1 + standard ML",1,17,96.0
+"Even wiring, untrained L1 + dopamine (random split)",1,17,78.5
+"Even wiring, untrained L1 + dopamine (real valence)",1,17,83.0
+"Even wiring, untrained L1 + standard ML",1,17,93.0
+No fly: standard ML on raw smells,1,17,75.0
+"Real fly, untrained L1 + dopamine (random split)",3,17,81.5
+"Real fly, untrained L1 + dopamine (real valence)",3,17,90.0
+"Real fly, untrained L1 + standard ML",3,17,97.5
+"Shuffled fly, untrained L1 + dopamine (random split)",3,17,81.5
+"Shuffled fly, untrained L1 + dopamine (real valence)",3,17,88.5
+"Shuffled fly, untrained L1 + standard ML",3,17,96.5
+"Even wiring, untrained L1 + dopamine (random split)",3,17,78.5
+"Even wiring, untrained L1 + dopamine (real valence)",3,17,90.0
+"Even wiring, untrained L1 + standard ML",3,17,97.0
+No fly: standard ML on raw smells,3,17,90.0
+"Real fly, untrained L1 + dopamine (random split)",1,18,83.0
+"Real fly, untrained L1 + dopamine (real valence)",1,18,83.5
+"Real fly, untrained L1 + standard ML",1,18,94.5
+"Shuffled fly, untrained L1 + dopamine (random split)",1,18,80.0
+"Shuffled fly, untrained L1 + dopamine (real valence)",1,18,85.0
+"Shuffled fly, untrained L1 + standard ML",1,18,93.0
+"Even wiring, untrained L1 + dopamine (random split)",1,18,86.0
+"Even wiring, untrained L1 + dopamine (real valence)",1,18,84.0
+"Even wiring, untrained L1 + standard ML",1,18,89.0
+No fly: standard ML on raw smells,1,18,86.5
+"Real fly, untrained L1 + dopamine (random split)",3,18,87.5
+"Real fly, untrained L1 + dopamine (real valence)",3,18,91.5
+"Real fly, untrained L1 + standard ML",3,18,92.5
+"Shuffled fly, untrained L1 + dopamine (random split)",3,18,91.5
+"Shuffled fly, untrained L1 + dopamine (real valence)",3,18,89.5
+"Shuffled fly, untrained L1 + standard ML",3,18,90.5
+"Even wiring, untrained L1 + dopamine (random split)",3,18,89.0
+"Even wiring, untrained L1 + dopamine (real valence)",3,18,86.5
+"Even wiring, untrained L1 + standard ML",3,18,91.0
+No fly: standard ML on raw smells,3,18,94.0
+"Real fly, untrained L1 + dopamine (random split)",1,19,65.0
+"Real fly, untrained L1 + dopamine (real valence)",1,19,74.5
+"Real fly, untrained L1 + standard ML",1,19,88.5
+"Shuffled fly, untrained L1 + dopamine (random split)",1,19,63.0
+"Shuffled fly, untrained L1 + dopamine (real valence)",1,19,80.5
+"Shuffled fly, untrained L1 + standard ML",1,19,86.5
+"Even wiring, untrained L1 + dopamine (random split)",1,19,55.5
+"Even wiring, untrained L1 + dopamine (real valence)",1,19,75.5
+"Even wiring, untrained L1 + standard ML",1,19,86.5
+No fly: standard ML on raw smells,1,19,70.5
+"Real fly, untrained L1 + dopamine (random split)",3,19,70.0
+"Real fly, untrained L1 + dopamine (real valence)",3,19,79.0
+"Real fly, untrained L1 + standard ML",3,19,94.5
+"Shuffled fly, untrained L1 + dopamine (random split)",3,19,63.0
+"Shuffled fly, untrained L1 + dopamine (real valence)",3,19,88.5
+"Shuffled fly, untrained L1 + standard ML",3,19,94.5
+"Even wiring, untrained L1 + dopamine (random split)",3,19,64.0
+"Even wiring, untrained L1 + dopamine (real valence)",3,19,80.5
+"Even wiring, untrained L1 + standard ML",3,19,93.5
+No fly: standard ML on raw smells,3,19,81.0

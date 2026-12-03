@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+# only for train_fly_faces.py, train_fly_faces_v2.py and train_fly_inputs.py:
+# torch

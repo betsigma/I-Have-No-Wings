@@ -1,0 +1,521 @@
+rule,test,version,trial,value,chance_agreement
+standard ML,learned,"Same brain, new sniffs",0,95.0,50.245
+standard ML,learned,Scrambled memory-cell wiring,0,93.0,50.175
+standard ML,learned,Even wiring,0,93.5,50.35
+standard ML,learned,No fly (raw smells),0,82.5,49.93
+standard ML,accuracy on learned smells,Original,0,96.5,nan
+standard ML,accuracy on learned smells,"Same brain, new sniffs",0,95.5,nan
+standard ML,accuracy on learned smells,Scrambled memory-cell wiring,0,95.5,nan
+standard ML,accuracy on learned smells,Even wiring,0,93.0,nan
+standard ML,accuracy on learned smells,No fly (raw smells),0,82.0,nan
+standard ML,NEW,"Same brain, new sniffs",0,84.054,52.755
+standard ML,NEW,Scrambled memory-cell wiring,0,76.216,51.378
+standard ML,NEW,Even wiring,0,78.649,51.078
+standard ML,NEW,No fly (raw smells),0,75.946,50.958
+dopamine rule,learned,"Same brain, new sniffs",0,87.5,50.03
+dopamine rule,learned,Scrambled memory-cell wiring,0,88.5,50.03
+dopamine rule,learned,Scrambled whole pathway,0,88.0,50.02
+dopamine rule,learned,Even wiring,0,89.0,50.0
+dopamine rule,accuracy on learned smells,Original,0,90.0,nan
+dopamine rule,accuracy on learned smells,"Same brain, new sniffs",0,88.5,nan
+dopamine rule,accuracy on learned smells,Scrambled memory-cell wiring,0,87.5,nan
+dopamine rule,accuracy on learned smells,Scrambled whole pathway,0,87.0,nan
+dopamine rule,accuracy on learned smells,Even wiring,0,90.0,nan
+dopamine rule,NEW,"Same brain, new sniffs",0,78.108,50.418
+dopamine rule,NEW,Scrambled memory-cell wiring,0,71.892,50.247
+dopamine rule,NEW,Scrambled whole pathway,0,72.703,50.646
+dopamine rule,NEW,Even wiring,0,78.108,50.608
+standard ML,learned,"Same brain, new sniffs",1,96.0,50.015
+standard ML,learned,Scrambled memory-cell wiring,1,93.5,50.03
+standard ML,learned,Even wiring,1,94.5,50.03
+standard ML,learned,No fly (raw smells),1,83.5,50.21
+standard ML,accuracy on learned smells,Original,1,96.5,nan
+standard ML,accuracy on learned smells,"Same brain, new sniffs",1,98.5,nan
+standard ML,accuracy on learned smells,Scrambled memory-cell wiring,1,96.0,nan
+standard ML,accuracy on learned smells,Even wiring,1,97.0,nan
+standard ML,accuracy on learned smells,No fly (raw smells),1,86.0,nan
+standard ML,NEW,"Same brain, new sniffs",1,82.162,51.578
+standard ML,NEW,Scrambled memory-cell wiring,1,80.541,51.14
+standard ML,NEW,Even wiring,1,77.568,51.534
+standard ML,NEW,No fly (raw smells),1,68.108,52.805
+dopamine rule,learned,"Same brain, new sniffs",1,84.5,50.01
+dopamine rule,learned,Scrambled memory-cell wiring,1,83.0,49.955
+dopamine rule,learned,Scrambled whole pathway,1,84.0,49.955
+dopamine rule,learned,Even wiring,1,85.5,50.03
+dopamine rule,accuracy on learned smells,Original,1,88.5,nan
+dopamine rule,accuracy on learned smells,"Same brain, new sniffs",1,93.0,nan
+dopamine rule,accuracy on learned smells,Scrambled memory-cell wiring,1,90.5,nan
+dopamine rule,accuracy on learned smells,Scrambled whole pathway,1,93.5,nan
+dopamine rule,accuracy on learned smells,Even wiring,1,93.0,nan
+dopamine rule,NEW,"Same brain, new sniffs",1,79.73,51.841
+dopamine rule,NEW,Scrambled memory-cell wiring,1,63.243,48.527
+dopamine rule,NEW,Scrambled whole pathway,1,67.027,49.79
+dopamine rule,NEW,Even wiring,1,65.135,52.893
+standard ML,learned,"Same brain, new sniffs",2,93.0,50.0
+standard ML,learned,Scrambled memory-cell wiring,2,93.5,50.01
+standard ML,learned,Even wiring,2,93.5,49.99
+standard ML,learned,No fly (raw smells),2,77.0,50.06
+standard ML,accuracy on learned smells,Original,2,96.0,nan
+standard ML,accuracy on learned smells,"Same brain, new sniffs",2,96.0,nan
+standard ML,accuracy on learned smells,Scrambled memory-cell wiring,2,96.5,nan
+standard ML,accuracy on learned smells,Even wiring,2,96.5,nan
+standard ML,accuracy on learned smells,No fly (raw smells),2,78.0,nan
+standard ML,NEW,"Same brain, new sniffs",2,90.27,58.656
+standard ML,NEW,Scrambled memory-cell wiring,2,84.054,56.001
+standard ML,NEW,Even wiring,2,84.865,58.887
+standard ML,NEW,No fly (raw smells),2,84.595,58.541
+dopamine rule,learned,"Same brain, new sniffs",2,91.0,50.605
+dopamine rule,learned,Scrambled memory-cell wiring,2,88.0,50.385
+dopamine rule,learned,Scrambled whole pathway,2,90.0,50.715
+dopamine rule,learned,Even wiring,2,88.0,50.605
+dopamine rule,accuracy on learned smells,Original,2,87.5,nan
+dopamine rule,accuracy on learned smells,"Same brain, new sniffs",2,85.5,nan
+dopamine rule,accuracy on learned smells,Scrambled memory-cell wiring,2,90.5,nan
+dopamine rule,accuracy on learned smells,Scrambled whole pathway,2,88.5,nan
+dopamine rule,accuracy on learned smells,Even wiring,2,86.5,nan
+dopamine rule,NEW,"Same brain, new sniffs",2,92.973,67.677
+dopamine rule,NEW,Scrambled memory-cell wiring,2,81.622,64.463
+dopamine rule,NEW,Scrambled whole pathway,2,80.27,59.481
+dopamine rule,NEW,Even wiring,2,82.703,67.034
+standard ML,learned,"Same brain, new sniffs",3,97.5,50.02
+standard ML,learned,Scrambled memory-cell wiring,3,98.0,50.005
+standard ML,learned,Even wiring,3,97.0,50.015
+standard ML,learned,No fly (raw smells),3,86.0,50.115
+standard ML,accuracy on learned smells,Original,3,99.5,nan
+standard ML,accuracy on learned smells,"Same brain, new sniffs",3,98.0,nan
+standard ML,accuracy on learned smells,Scrambled memory-cell wiring,3,98.5,nan
+standard ML,accuracy on learned smells,Even wiring,3,97.5,nan
+standard ML,accuracy on learned smells,No fly (raw smells),3,85.5,nan
+standard ML,NEW,"Same brain, new sniffs",3,83.514,51.125
+standard ML,NEW,Scrambled memory-cell wiring,3,74.865,50.868
+standard ML,NEW,Even wiring,3,75.135,50.836
+standard ML,NEW,No fly (raw smells),3,73.514,51.993
+dopamine rule,learned,"Same brain, new sniffs",3,94.0,51.425
+dopamine rule,learned,Scrambled memory-cell wiring,3,93.5,51.35
+dopamine rule,learned,Scrambled whole pathway,3,88.0,51.875
+dopamine rule,learned,Even wiring,3,85.0,51.875
+dopamine rule,accuracy on learned smells,Original,3,91.5,nan
+dopamine rule,accuracy on learned smells,"Same brain, new sniffs",3,90.5,nan
+dopamine rule,accuracy on learned smells,Scrambled memory-cell wiring,3,91.0,nan
+dopamine rule,accuracy on learned smells,Scrambled whole pathway,3,87.5,nan
+dopamine rule,accuracy on learned smells,Even wiring,3,84.5,nan
+dopamine rule,NEW,"Same brain, new sniffs",3,90.541,56.416
+dopamine rule,NEW,Scrambled memory-cell wiring,3,81.892,53.208
+dopamine rule,NEW,Scrambled whole pathway,3,84.324,57.753
+dopamine rule,NEW,Even wiring,3,81.892,54.991
+standard ML,learned,"Same brain, new sniffs",4,89.0,50.3
+standard ML,learned,Scrambled memory-cell wiring,4,87.5,50.35
+standard ML,learned,Even wiring,4,88.0,50.2
+standard ML,learned,No fly (raw smells),4,75.5,50.65
+standard ML,accuracy on learned smells,Original,4,91.0,nan
+standard ML,accuracy on learned smells,"Same brain, new sniffs",4,89.0,nan
+standard ML,accuracy on learned smells,Scrambled memory-cell wiring,4,91.5,nan
+standard ML,accuracy on learned smells,Even wiring,4,91.0,nan
+standard ML,accuracy on learned smells,No fly (raw smells),4,75.5,nan
+standard ML,NEW,"Same brain, new sniffs",4,82.703,59.104
+standard ML,NEW,Scrambled memory-cell wiring,4,81.351,58.505
+standard ML,NEW,Even wiring,4,80.541,58.625
+standard ML,NEW,No fly (raw smells),4,76.216,53.833
+dopamine rule,learned,"Same brain, new sniffs",4,84.5,49.99
+dopamine rule,learned,Scrambled memory-cell wiring,4,81.0,49.975
+dopamine rule,learned,Scrambled whole pathway,4,84.0,49.945
+dopamine rule,learned,Even wiring,4,80.5,49.94
+dopamine rule,accuracy on learned smells,Original,4,84.5,nan
+dopamine rule,accuracy on learned smells,"Same brain, new sniffs",4,85.0,nan
+dopamine rule,accuracy on learned smells,Scrambled memory-cell wiring,4,82.5,nan
+dopamine rule,accuracy on learned smells,Scrambled whole pathway,4,87.5,nan
+dopamine rule,accuracy on learned smells,Even wiring,4,79.0,nan
+dopamine rule,NEW,"Same brain, new sniffs",4,86.216,61.699
+dopamine rule,NEW,Scrambled memory-cell wiring,4,78.649,56.913
+dopamine rule,NEW,Scrambled whole pathway,4,79.189,60.104
+dopamine rule,NEW,Even wiring,4,74.324,55.052
+standard ML,learned,"Same brain, new sniffs",5,97.5,50.01
+standard ML,learned,Scrambled memory-cell wiring,5,97.0,50.0
+standard ML,learned,Even wiring,5,96.5,49.97
+standard ML,learned,No fly (raw smells),5,85.5,50.01
+standard ML,accuracy on learned smells,Original,5,98.0,nan
+standard ML,accuracy on learned smells,"Same brain, new sniffs",5,99.5,nan
+standard ML,accuracy on learned smells,Scrambled memory-cell wiring,5,99.0,nan
+standard ML,accuracy on learned smells,Even wiring,5,98.5,nan
+standard ML,accuracy on learned smells,No fly (raw smells),5,84.5,nan
+standard ML,NEW,"Same brain, new sniffs",5,71.351,49.947
+standard ML,NEW,Scrambled memory-cell wiring,5,67.568,49.825
+standard ML,NEW,Even wiring,5,72.432,50.018
+standard ML,NEW,No fly (raw smells),5,60.27,50.57
+dopamine rule,learned,"Same brain, new sniffs",5,91.0,50.605
+dopamine rule,learned,Scrambled memory-cell wiring,5,92.0,51.155
+dopamine rule,learned,Scrambled whole pathway,5,91.5,50.66
+dopamine rule,learned,Even wiring,5,91.0,51.265
+dopamine rule,accuracy on learned smells,Original,5,88.5,nan
+dopamine rule,accuracy on learned smells,"Same brain, new sniffs",5,90.5,nan
+dopamine rule,accuracy on learned smells,Scrambled memory-cell wiring,5,88.5,nan
+dopamine rule,accuracy on learned smells,Scrambled whole pathway,5,92.0,nan
+dopamine rule,accuracy on learned smells,Even wiring,5,86.5,nan
+dopamine rule,NEW,"Same brain, new sniffs",5,77.027,51.087
+dopamine rule,NEW,Scrambled memory-cell wiring,5,68.649,53.125
+dopamine rule,NEW,Scrambled whole pathway,5,69.189,51.404
+dopamine rule,NEW,Even wiring,5,69.189,54.484
+standard ML,learned,"Same brain, new sniffs",6,93.0,50.18
+standard ML,learned,Scrambled memory-cell wiring,6,94.5,50.21
+standard ML,learned,Even wiring,6,95.5,50.27
+standard ML,learned,No fly (raw smells),6,87.5,50.57
+standard ML,accuracy on learned smells,Original,6,95.0,nan
+standard ML,accuracy on learned smells,"Same brain, new sniffs",6,91.0,nan
+standard ML,accuracy on learned smells,Scrambled memory-cell wiring,6,92.5,nan
+standard ML,accuracy on learned smells,Even wiring,6,93.5,nan
+standard ML,accuracy on learned smells,No fly (raw smells),6,84.5,nan
+standard ML,NEW,"Same brain, new sniffs",6,80.0,50.491
+standard ML,NEW,Scrambled memory-cell wiring,6,78.649,50.596
+standard ML,NEW,Even wiring,6,77.297,50.0
+standard ML,NEW,No fly (raw smells),6,75.946,50.877
+dopamine rule,learned,"Same brain, new sniffs",6,91.5,50.27
+dopamine rule,learned,Scrambled memory-cell wiring,6,91.0,50.48
+dopamine rule,learned,Scrambled whole pathway,6,89.5,50.69
+dopamine rule,learned,Even wiring,6,91.5,50.33
+dopamine rule,accuracy on learned smells,Original,6,83.0,nan
+dopamine rule,accuracy on learned smells,"Same brain, new sniffs",6,81.5,nan
+dopamine rule,accuracy on learned smells,Scrambled memory-cell wiring,6,83.0,nan
+dopamine rule,accuracy on learned smells,Scrambled whole pathway,6,83.5,nan
+dopamine rule,accuracy on learned smells,Even wiring,6,84.5,nan
+dopamine rule,NEW,"Same brain, new sniffs",6,82.703,51.459
+dopamine rule,NEW,Scrambled memory-cell wiring,6,78.108,53.459
+dopamine rule,NEW,Scrambled whole pathway,6,77.027,52.595
+dopamine rule,NEW,Even wiring,6,77.568,53.568
+standard ML,learned,"Same brain, new sniffs",7,96.0,50.04
+standard ML,learned,Scrambled memory-cell wiring,7,96.0,50.04
+standard ML,learned,Even wiring,7,91.5,50.11
+standard ML,learned,No fly (raw smells),7,86.0,50.02
+standard ML,accuracy on learned smells,Original,7,98.0,nan
+standard ML,accuracy on learned smells,"Same brain, new sniffs",7,98.0,nan
+standard ML,accuracy on learned smells,Scrambled memory-cell wiring,7,98.0,nan
+standard ML,accuracy on learned smells,Even wiring,7,93.5,nan
+standard ML,accuracy on learned smells,No fly (raw smells),7,87.0,nan
+standard ML,NEW,"Same brain, new sniffs",7,77.027,51.514
+standard ML,NEW,Scrambled memory-cell wiring,7,74.054,50.245
+standard ML,NEW,Even wiring,7,75.946,51.514
+standard ML,NEW,No fly (raw smells),7,68.378,49.877
+dopamine rule,learned,"Same brain, new sniffs",7,88.0,54.16
+dopamine rule,learned,Scrambled memory-cell wiring,7,86.5,52.72
+dopamine rule,learned,Scrambled whole pathway,7,86.5,55.28
+dopamine rule,learned,Even wiring,7,83.5,53.04
+dopamine rule,accuracy on learned smells,Original,7,84.0,nan
+dopamine rule,accuracy on learned smells,"Same brain, new sniffs",7,86.0,nan
+dopamine rule,accuracy on learned smells,Scrambled memory-cell wiring,7,91.5,nan
+dopamine rule,accuracy on learned smells,Scrambled whole pathway,7,83.5,nan
+dopamine rule,accuracy on learned smells,Even wiring,7,84.5,nan
+dopamine rule,NEW,"Same brain, new sniffs",7,84.054,66.879
+dopamine rule,NEW,Scrambled memory-cell wiring,7,72.162,55.733
+dopamine rule,NEW,Scrambled whole pathway,7,83.243,69.268
+dopamine rule,NEW,Even wiring,7,77.027,61.147
+standard ML,learned,"Same brain, new sniffs",8,94.0,50.04
+standard ML,learned,Scrambled memory-cell wiring,8,93.0,50.04
+standard ML,learned,Even wiring,8,93.0,50.08
+standard ML,learned,No fly (raw smells),8,87.0,50.36
+standard ML,accuracy on learned smells,Original,8,96.0,nan
+standard ML,accuracy on learned smells,"Same brain, new sniffs",8,97.0,nan
+standard ML,accuracy on learned smells,Scrambled memory-cell wiring,8,95.0,nan
+standard ML,accuracy on learned smells,Even wiring,8,95.0,nan
+standard ML,accuracy on learned smells,No fly (raw smells),8,86.0,nan
+standard ML,NEW,"Same brain, new sniffs",8,82.703,51.109
+standard ML,NEW,Scrambled memory-cell wiring,8,80.0,51.687
+standard ML,NEW,Even wiring,8,76.486,50.675
+standard ML,NEW,No fly (raw smells),8,81.351,51.639
+dopamine rule,learned,"Same brain, new sniffs",8,94.0,50.98
+dopamine rule,learned,Scrambled memory-cell wiring,8,92.0,51.12
+dopamine rule,learned,Scrambled whole pathway,8,89.0,50.28
+dopamine rule,learned,Even wiring,8,90.5,50.63
+dopamine rule,accuracy on learned smells,Original,8,90.0,nan
+dopamine rule,accuracy on learned smells,"Same brain, new sniffs",8,91.0,nan
+dopamine rule,accuracy on learned smells,Scrambled memory-cell wiring,8,87.0,nan
+dopamine rule,accuracy on learned smells,Scrambled whole pathway,8,85.0,nan
+dopamine rule,accuracy on learned smells,Even wiring,8,84.5,nan
+dopamine rule,NEW,"Same brain, new sniffs",8,85.135,54.634
+dopamine rule,NEW,Scrambled memory-cell wiring,8,76.486,54.634
+dopamine rule,NEW,Scrambled whole pathway,8,80.541,57.753
+dopamine rule,NEW,Even wiring,8,74.054,55.436
+standard ML,learned,"Same brain, new sniffs",9,95.5,50.03
+standard ML,learned,Scrambled memory-cell wiring,9,96.0,50.015
+standard ML,learned,Even wiring,9,96.5,50.0
+standard ML,learned,No fly (raw smells),9,88.5,49.94
+standard ML,accuracy on learned smells,Original,9,96.5,nan
+standard ML,accuracy on learned smells,"Same brain, new sniffs",9,97.0,nan
+standard ML,accuracy on learned smells,Scrambled memory-cell wiring,9,96.5,nan
+standard ML,accuracy on learned smells,Even wiring,9,98.0,nan
+standard ML,accuracy on learned smells,No fly (raw smells),9,87.0,nan
+standard ML,NEW,"Same brain, new sniffs",9,85.135,54.821
+standard ML,NEW,Scrambled memory-cell wiring,9,83.784,54.383
+standard ML,NEW,Even wiring,9,78.919,52.805
+standard ML,NEW,No fly (raw smells),9,85.676,54.821
+dopamine rule,learned,"Same brain, new sniffs",9,92.0,50.105
+dopamine rule,learned,Scrambled memory-cell wiring,9,90.5,50.0
+dopamine rule,learned,Scrambled whole pathway,9,92.5,50.14
+dopamine rule,learned,Even wiring,9,91.0,50.035
+dopamine rule,accuracy on learned smells,Original,9,91.5,nan
+dopamine rule,accuracy on learned smells,"Same brain, new sniffs",9,88.5,nan
+dopamine rule,accuracy on learned smells,Scrambled memory-cell wiring,9,88.0,nan
+dopamine rule,accuracy on learned smells,Scrambled whole pathway,9,89.0,nan
+dopamine rule,accuracy on learned smells,Even wiring,9,89.5,nan
+dopamine rule,NEW,"Same brain, new sniffs",9,87.297,52.045
+dopamine rule,NEW,Scrambled memory-cell wiring,9,86.216,53.331
+dopamine rule,NEW,Scrambled whole pathway,9,81.622,51.286
+dopamine rule,NEW,Even wiring,9,83.243,52.337
+standard ML,learned,"Same brain, new sniffs",10,92.0,50.015
+standard ML,learned,Scrambled memory-cell wiring,10,94.5,49.98
+standard ML,learned,Even wiring,10,93.0,49.995
+standard ML,learned,No fly (raw smells),10,79.0,50.005
+standard ML,accuracy on learned smells,Original,10,96.5,nan
+standard ML,accuracy on learned smells,"Same brain, new sniffs",10,95.5,nan
+standard ML,accuracy on learned smells,Scrambled memory-cell wiring,10,98.0,nan
+standard ML,accuracy on learned smells,Even wiring,10,96.5,nan
+standard ML,accuracy on learned smells,No fly (raw smells),10,78.5,nan
+standard ML,NEW,"Same brain, new sniffs",10,78.649,52.513
+standard ML,NEW,Scrambled memory-cell wiring,10,75.946,52.045
+standard ML,NEW,Even wiring,10,75.946,51.695
+standard ML,NEW,No fly (raw smells),10,71.622,51.928
+dopamine rule,learned,"Same brain, new sniffs",10,87.0,50.84
+dopamine rule,learned,Scrambled memory-cell wiring,10,85.0,50.12
+dopamine rule,learned,Scrambled whole pathway,10,85.0,50.36
+dopamine rule,learned,Even wiring,10,84.5,51.5
+dopamine rule,accuracy on learned smells,Original,10,87.0,nan
+dopamine rule,accuracy on learned smells,"Same brain, new sniffs",10,86.0,nan
+dopamine rule,accuracy on learned smells,Scrambled memory-cell wiring,10,89.0,nan
+dopamine rule,accuracy on learned smells,Scrambled whole pathway,10,87.0,nan
+dopamine rule,accuracy on learned smells,Even wiring,10,81.5,nan
+dopamine rule,NEW,"Same brain, new sniffs",10,78.378,55.033
+dopamine rule,NEW,Scrambled memory-cell wiring,10,69.189,53.02
+dopamine rule,NEW,Scrambled whole pathway,10,67.027,52.4
+dopamine rule,NEW,Even wiring,10,75.135,55.652
+standard ML,learned,"Same brain, new sniffs",11,93.0,50.015
+standard ML,learned,Scrambled memory-cell wiring,11,93.5,50.09
+standard ML,learned,Even wiring,11,92.5,50.03
+standard ML,learned,No fly (raw smells),11,83.5,49.58
+standard ML,accuracy on learned smells,Original,11,94.5,nan
+standard ML,accuracy on learned smells,"Same brain, new sniffs",11,97.5,nan
+standard ML,accuracy on learned smells,Scrambled memory-cell wiring,11,96.0,nan
+standard ML,accuracy on learned smells,Even wiring,11,96.0,nan
+standard ML,accuracy on learned smells,No fly (raw smells),11,84.0,nan
+standard ML,NEW,"Same brain, new sniffs",11,87.297,50.491
+standard ML,NEW,Scrambled memory-cell wiring,11,87.838,50.92
+standard ML,NEW,Even wiring,11,88.649,51.135
+standard ML,NEW,No fly (raw smells),11,82.703,52.24
+dopamine rule,learned,"Same brain, new sniffs",11,88.0,50.24
+dopamine rule,learned,Scrambled memory-cell wiring,11,83.5,49.78
+dopamine rule,learned,Scrambled whole pathway,11,83.5,49.94
+dopamine rule,learned,Even wiring,11,83.5,49.94
+dopamine rule,accuracy on learned smells,Original,11,88.0,nan
+dopamine rule,accuracy on learned smells,"Same brain, new sniffs",11,89.0,nan
+dopamine rule,accuracy on learned smells,Scrambled memory-cell wiring,11,92.5,nan
+dopamine rule,accuracy on learned smells,Scrambled whole pathway,11,90.5,nan
+dopamine rule,accuracy on learned smells,Even wiring,11,91.5,nan
+dopamine rule,NEW,"Same brain, new sniffs",11,91.351,53.226
+dopamine rule,NEW,Scrambled memory-cell wiring,11,84.324,51.882
+dopamine rule,NEW,Scrambled whole pathway,11,82.162,52.554
+dopamine rule,NEW,Even wiring,11,85.946,54.167
+standard ML,learned,"Same brain, new sniffs",12,98.5,50.0
+standard ML,learned,Scrambled memory-cell wiring,12,98.5,49.99
+standard ML,learned,Even wiring,12,98.5,50.0
+standard ML,learned,No fly (raw smells),12,88.0,50.075
+standard ML,accuracy on learned smells,Original,12,99.5,nan
+standard ML,accuracy on learned smells,"Same brain, new sniffs",12,99.0,nan
+standard ML,accuracy on learned smells,Scrambled memory-cell wiring,12,99.0,nan
+standard ML,accuracy on learned smells,Even wiring,12,99.0,nan
+standard ML,accuracy on learned smells,No fly (raw smells),12,87.5,nan
+standard ML,NEW,"Same brain, new sniffs",12,73.243,52.393
+standard ML,NEW,Scrambled memory-cell wiring,12,66.486,48.896
+standard ML,NEW,Even wiring,12,71.081,50.552
+standard ML,NEW,No fly (raw smells),12,65.135,51.534
+dopamine rule,learned,"Same brain, new sniffs",12,89.5,49.93
+dopamine rule,learned,Scrambled memory-cell wiring,12,90.5,50.01
+dopamine rule,learned,Scrambled whole pathway,12,90.5,49.97
+dopamine rule,learned,Even wiring,12,91.5,50.05
+dopamine rule,accuracy on learned smells,Original,12,93.0,nan
+dopamine rule,accuracy on learned smells,"Same brain, new sniffs",12,93.5,nan
+dopamine rule,accuracy on learned smells,Scrambled memory-cell wiring,12,97.5,nan
+dopamine rule,accuracy on learned smells,Scrambled whole pathway,12,97.5,nan
+dopamine rule,accuracy on learned smells,Even wiring,12,97.5,nan
+dopamine rule,NEW,"Same brain, new sniffs",12,81.622,57.572
+dopamine rule,NEW,Scrambled memory-cell wiring,12,68.378,54.906
+dopamine rule,NEW,Scrambled whole pathway,12,71.081,50.0
+dopamine rule,NEW,Even wiring,12,79.189,56.825
+standard ML,learned,"Same brain, new sniffs",13,91.0,49.985
+standard ML,learned,Scrambled memory-cell wiring,13,88.5,49.97
+standard ML,learned,Even wiring,13,91.5,50.0
+standard ML,learned,No fly (raw smells),13,86.5,49.85
+standard ML,accuracy on learned smells,Original,13,92.5,nan
+standard ML,accuracy on learned smells,"Same brain, new sniffs",13,94.5,nan
+standard ML,accuracy on learned smells,Scrambled memory-cell wiring,13,93.0,nan
+standard ML,accuracy on learned smells,Even wiring,13,92.0,nan
+standard ML,accuracy on learned smells,No fly (raw smells),13,89.0,nan
+standard ML,NEW,"Same brain, new sniffs",13,79.189,50.964
+standard ML,NEW,Scrambled memory-cell wiring,13,73.784,50.193
+standard ML,NEW,Even wiring,13,74.054,50.723
+standard ML,NEW,No fly (raw smells),13,69.73,48.023
+dopamine rule,learned,"Same brain, new sniffs",13,83.5,50.0
+dopamine rule,learned,Scrambled memory-cell wiring,13,83.5,49.97
+dopamine rule,learned,Scrambled whole pathway,13,83.0,50.165
+dopamine rule,learned,Even wiring,13,83.0,49.895
+dopamine rule,accuracy on learned smells,Original,13,81.5,nan
+dopamine rule,accuracy on learned smells,"Same brain, new sniffs",13,85.0,nan
+dopamine rule,accuracy on learned smells,Scrambled memory-cell wiring,13,89.0,nan
+dopamine rule,accuracy on learned smells,Scrambled whole pathway,13,84.5,nan
+dopamine rule,accuracy on learned smells,Even wiring,13,88.5,nan
+dopamine rule,NEW,"Same brain, new sniffs",13,79.73,50.289
+dopamine rule,NEW,Scrambled memory-cell wiring,13,79.459,50.643
+dopamine rule,NEW,Scrambled whole pathway,13,76.757,50.643
+dopamine rule,NEW,Even wiring,13,78.378,51.093
+standard ML,learned,"Same brain, new sniffs",14,96.5,50.01
+standard ML,learned,Scrambled memory-cell wiring,14,97.0,50.005
+standard ML,learned,Even wiring,14,96.5,50.0
+standard ML,learned,No fly (raw smells),14,84.0,50.085
+standard ML,accuracy on learned smells,Original,14,98.5,nan
+standard ML,accuracy on learned smells,"Same brain, new sniffs",14,98.0,nan
+standard ML,accuracy on learned smells,Scrambled memory-cell wiring,14,98.5,nan
+standard ML,accuracy on learned smells,Even wiring,14,98.0,nan
+standard ML,accuracy on learned smells,No fly (raw smells),14,82.5,nan
+standard ML,NEW,"Same brain, new sniffs",14,78.919,50.047
+standard ML,NEW,Scrambled memory-cell wiring,14,74.054,49.907
+standard ML,NEW,Even wiring,14,72.162,49.801
+standard ML,NEW,No fly (raw smells),14,72.432,50.421
+dopamine rule,learned,"Same brain, new sniffs",14,91.5,50.36
+dopamine rule,learned,Scrambled memory-cell wiring,14,92.5,50.04
+dopamine rule,learned,Scrambled whole pathway,14,89.5,50.28
+dopamine rule,learned,Even wiring,14,87.5,50.04
+dopamine rule,accuracy on learned smells,Original,14,90.0,nan
+dopamine rule,accuracy on learned smells,"Same brain, new sniffs",14,88.5,nan
+dopamine rule,accuracy on learned smells,Scrambled memory-cell wiring,14,91.5,nan
+dopamine rule,accuracy on learned smells,Scrambled whole pathway,14,88.5,nan
+dopamine rule,accuracy on learned smells,Even wiring,14,84.5,nan
+dopamine rule,NEW,"Same brain, new sniffs",14,77.297,50.013
+dopamine rule,NEW,Scrambled memory-cell wiring,14,74.595,49.54
+dopamine rule,NEW,Scrambled whole pathway,14,77.027,50.263
+dopamine rule,NEW,Even wiring,14,75.405,49.5
+standard ML,learned,"Same brain, new sniffs",15,92.5,49.95
+standard ML,learned,Scrambled memory-cell wiring,15,93.0,49.98
+standard ML,learned,Even wiring,15,91.0,49.98
+standard ML,learned,No fly (raw smells),15,72.5,49.93
+standard ML,accuracy on learned smells,Original,15,97.0,nan
+standard ML,accuracy on learned smells,"Same brain, new sniffs",15,95.5,nan
+standard ML,accuracy on learned smells,Scrambled memory-cell wiring,15,96.0,nan
+standard ML,accuracy on learned smells,Even wiring,15,94.0,nan
+standard ML,accuracy on learned smells,No fly (raw smells),15,73.5,nan
+standard ML,NEW,"Same brain, new sniffs",15,76.216,50.736
+standard ML,NEW,Scrambled memory-cell wiring,15,72.432,50.473
+standard ML,NEW,Even wiring,15,71.081,49.763
+standard ML,NEW,No fly (raw smells),15,63.514,49.08
+dopamine rule,learned,"Same brain, new sniffs",15,86.0,50.0
+dopamine rule,learned,Scrambled memory-cell wiring,15,83.5,50.0
+dopamine rule,learned,Scrambled whole pathway,15,86.5,50.0
+dopamine rule,learned,Even wiring,15,85.0,50.0
+dopamine rule,accuracy on learned smells,Original,15,92.0,nan
+dopamine rule,accuracy on learned smells,"Same brain, new sniffs",15,88.0,nan
+dopamine rule,accuracy on learned smells,Scrambled memory-cell wiring,15,88.5,nan
+dopamine rule,accuracy on learned smells,Scrambled whole pathway,15,83.5,nan
+dopamine rule,accuracy on learned smells,Even wiring,15,84.0,nan
+dopamine rule,NEW,"Same brain, new sniffs",15,77.297,50.89
+dopamine rule,NEW,Scrambled memory-cell wiring,15,71.081,50.798
+dopamine rule,NEW,Scrambled whole pathway,15,65.946,49.54
+dopamine rule,NEW,Even wiring,15,66.757,51.779
+standard ML,learned,"Same brain, new sniffs",16,94.5,50.01
+standard ML,learned,Scrambled memory-cell wiring,16,95.0,50.005
+standard ML,learned,Even wiring,16,92.5,50.0
+standard ML,learned,No fly (raw smells),16,90.0,50.075
+standard ML,accuracy on learned smells,Original,16,93.5,nan
+standard ML,accuracy on learned smells,"Same brain, new sniffs",16,97.0,nan
+standard ML,accuracy on learned smells,Scrambled memory-cell wiring,16,96.5,nan
+standard ML,accuracy on learned smells,Even wiring,16,95.0,nan
+standard ML,accuracy on learned smells,No fly (raw smells),16,89.5,nan
+standard ML,NEW,"Same brain, new sniffs",16,84.324,54.067
+standard ML,NEW,Scrambled memory-cell wiring,16,78.378,56.031
+standard ML,NEW,Even wiring,16,73.784,52.735
+standard ML,NEW,No fly (raw smells),16,72.973,48.317
+dopamine rule,learned,"Same brain, new sniffs",16,91.5,50.0
+dopamine rule,learned,Scrambled memory-cell wiring,16,88.5,50.0
+dopamine rule,learned,Scrambled whole pathway,16,89.5,50.0
+dopamine rule,learned,Even wiring,16,89.5,50.0
+dopamine rule,accuracy on learned smells,Original,16,87.0,nan
+dopamine rule,accuracy on learned smells,"Same brain, new sniffs",16,88.5,nan
+dopamine rule,accuracy on learned smells,Scrambled memory-cell wiring,16,91.5,nan
+dopamine rule,accuracy on learned smells,Scrambled whole pathway,16,95.5,nan
+dopamine rule,accuracy on learned smells,Even wiring,16,90.5,nan
+dopamine rule,NEW,"Same brain, new sniffs",16,85.676,50.365
+dopamine rule,NEW,Scrambled memory-cell wiring,16,80.811,50.424
+dopamine rule,NEW,Scrambled whole pathway,16,75.946,50.745
+dopamine rule,NEW,Even wiring,16,80.541,50.292
+standard ML,learned,"Same brain, new sniffs",17,92.5,50.12
+standard ML,learned,Scrambled memory-cell wiring,17,93.5,50.03
+standard ML,learned,Even wiring,17,95.0,50.075
+standard ML,learned,No fly (raw smells),17,80.5,49.82
+standard ML,accuracy on learned smells,Original,17,97.5,nan
+standard ML,accuracy on learned smells,"Same brain, new sniffs",17,95.0,nan
+standard ML,accuracy on learned smells,Scrambled memory-cell wiring,17,96.0,nan
+standard ML,accuracy on learned smells,Even wiring,17,97.5,nan
+standard ML,accuracy on learned smells,No fly (raw smells),17,81.0,nan
+standard ML,NEW,"Same brain, new sniffs",17,77.838,53.471
+standard ML,NEW,Scrambled memory-cell wiring,17,64.054,54.307
+standard ML,NEW,Even wiring,17,70.811,54.243
+standard ML,NEW,No fly (raw smells),17,66.216,50.45
+dopamine rule,learned,"Same brain, new sniffs",17,91.5,49.98
+dopamine rule,learned,Scrambled memory-cell wiring,17,90.0,49.88
+dopamine rule,learned,Scrambled whole pathway,17,89.0,49.76
+dopamine rule,learned,Even wiring,17,91.5,49.9
+dopamine rule,accuracy on learned smells,Original,17,87.0,nan
+dopamine rule,accuracy on learned smells,"Same brain, new sniffs",17,86.5,nan
+dopamine rule,accuracy on learned smells,Scrambled memory-cell wiring,17,85.0,nan
+dopamine rule,accuracy on learned smells,Scrambled whole pathway,17,84.0,nan
+dopamine rule,accuracy on learned smells,Even wiring,17,86.5,nan
+dopamine rule,NEW,"Same brain, new sniffs",17,77.568,50.666
+dopamine rule,NEW,Scrambled memory-cell wiring,17,69.73,52.026
+dopamine rule,NEW,Scrambled whole pathway,17,67.297,52.221
+dopamine rule,NEW,Even wiring,17,70.27,51.693
+standard ML,learned,"Same brain, new sniffs",18,91.5,49.98
+standard ML,learned,Scrambled memory-cell wiring,18,93.0,49.995
+standard ML,learned,Even wiring,18,92.5,50.0
+standard ML,learned,No fly (raw smells),18,91.5,50.01
+standard ML,accuracy on learned smells,Original,18,95.5,nan
+standard ML,accuracy on learned smells,"Same brain, new sniffs",18,94.0,nan
+standard ML,accuracy on learned smells,Scrambled memory-cell wiring,18,96.5,nan
+standard ML,accuracy on learned smells,Even wiring,18,95.0,nan
+standard ML,accuracy on learned smells,No fly (raw smells),18,91.0,nan
+standard ML,NEW,"Same brain, new sniffs",18,88.649,57.572
+standard ML,NEW,Scrambled memory-cell wiring,18,87.568,56.932
+standard ML,NEW,Even wiring,18,86.757,57.252
+standard ML,NEW,No fly (raw smells),18,80.0,51.173
+dopamine rule,learned,"Same brain, new sniffs",18,90.5,51.33
+dopamine rule,learned,Scrambled memory-cell wiring,18,92.0,51.12
+dopamine rule,learned,Scrambled whole pathway,18,91.5,50.63
+dopamine rule,learned,Even wiring,18,88.5,51.19
+dopamine rule,accuracy on learned smells,Original,18,85.0,nan
+dopamine rule,accuracy on learned smells,"Same brain, new sniffs",18,86.5,nan
+dopamine rule,accuracy on learned smells,Scrambled memory-cell wiring,18,87.0,nan
+dopamine rule,accuracy on learned smells,Scrambled whole pathway,18,89.5,nan
+dopamine rule,accuracy on learned smells,Even wiring,18,88.5,nan
+dopamine rule,NEW,"Same brain, new sniffs",18,85.405,59.585
+dopamine rule,NEW,Scrambled memory-cell wiring,18,84.595,59.467
+dopamine rule,NEW,Scrambled whole pathway,18,85.676,58.993
+dopamine rule,NEW,Even wiring,18,81.622,61.242
+standard ML,learned,"Same brain, new sniffs",19,94.0,50.08
+standard ML,learned,Scrambled memory-cell wiring,19,93.5,50.02
+standard ML,learned,Even wiring,19,93.5,49.98
+standard ML,learned,No fly (raw smells),19,83.0,49.8
+standard ML,accuracy on learned smells,Original,19,96.0,nan
+standard ML,accuracy on learned smells,"Same brain, new sniffs",19,97.0,nan
+standard ML,accuracy on learned smells,Scrambled memory-cell wiring,19,96.5,nan
+standard ML,accuracy on learned smells,Even wiring,19,97.5,nan
+standard ML,accuracy on learned smells,No fly (raw smells),19,83.0,nan
+standard ML,NEW,"Same brain, new sniffs",19,84.595,53.717
+standard ML,NEW,Scrambled memory-cell wiring,19,71.081,49.381
+standard ML,NEW,Even wiring,19,77.027,53.252
+standard ML,NEW,No fly (raw smells),19,75.405,53.717
+dopamine rule,learned,"Same brain, new sniffs",19,87.5,50.77
+dopamine rule,learned,Scrambled memory-cell wiring,19,86.0,50.935
+dopamine rule,learned,Scrambled whole pathway,19,89.5,51.21
+dopamine rule,learned,Even wiring,19,84.5,49.78
+dopamine rule,accuracy on learned smells,Original,19,85.5,nan
+dopamine rule,accuracy on learned smells,"Same brain, new sniffs",19,88.0,nan
+dopamine rule,accuracy on learned smells,Scrambled memory-cell wiring,19,89.5,nan
+dopamine rule,accuracy on learned smells,Scrambled whole pathway,19,89.0,nan
+dopamine rule,accuracy on learned smells,Even wiring,19,86.0,nan
+dopamine rule,NEW,"Same brain, new sniffs",19,88.108,57.749
+dopamine rule,NEW,Scrambled memory-cell wiring,19,77.568,51.937
+dopamine rule,NEW,Scrambled whole pathway,19,69.459,47.607
+dopamine rule,NEW,Even wiring,19,65.676,47.151

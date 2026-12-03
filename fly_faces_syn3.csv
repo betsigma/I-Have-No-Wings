@@ -1,0 +1,1201 @@
+data,method,shots,cover,trial,accuracy
+faces,"Real fly, busiest = top feature",1,0.0,0,51.667
+faces,"Real fly, random channel order",1,0.0,0,42.778
+faces,Shuffled fly,1,0.0,0,51.111
+faces,Even wiring,1,0.0,0,42.778
+faces,"Features only, no fly layer",1,0.0,0,59.444
+faces,"Real fly, busiest = top feature",1,0.3,0,27.222
+faces,"Real fly, random channel order",1,0.3,0,26.111
+faces,Shuffled fly,1,0.3,0,27.778
+faces,Even wiring,1,0.3,0,27.222
+faces,"Features only, no fly layer",1,0.3,0,37.778
+faces,"Real fly, busiest = top feature",1,0.5,0,16.667
+faces,"Real fly, random channel order",1,0.5,0,16.667
+faces,Shuffled fly,1,0.5,0,23.333
+faces,Even wiring,1,0.5,0,18.889
+faces,"Features only, no fly layer",1,0.5,0,31.667
+faces,"Real fly, busiest = top feature",2,0.0,0,68.125
+faces,"Real fly, random channel order",2,0.0,0,69.375
+faces,Shuffled fly,2,0.0,0,71.25
+faces,Even wiring,2,0.0,0,71.875
+faces,"Features only, no fly layer",2,0.0,0,74.375
+faces,"Real fly, busiest = top feature",2,0.3,0,31.25
+faces,"Real fly, random channel order",2,0.3,0,40.0
+faces,Shuffled fly,2,0.3,0,35.0
+faces,Even wiring,2,0.3,0,38.125
+faces,"Features only, no fly layer",2,0.3,0,44.375
+faces,"Real fly, busiest = top feature",2,0.5,0,25.625
+faces,"Real fly, random channel order",2,0.5,0,21.25
+faces,Shuffled fly,2,0.5,0,28.75
+faces,Even wiring,2,0.5,0,25.0
+faces,"Features only, no fly layer",2,0.5,0,31.875
+faces,"Real fly, busiest = top feature",3,0.0,0,72.857
+faces,"Real fly, random channel order",3,0.0,0,66.429
+faces,Shuffled fly,3,0.0,0,74.286
+faces,Even wiring,3,0.0,0,69.286
+faces,"Features only, no fly layer",3,0.0,0,81.429
+faces,"Real fly, busiest = top feature",3,0.3,0,42.857
+faces,"Real fly, random channel order",3,0.3,0,53.571
+faces,Shuffled fly,3,0.3,0,39.286
+faces,Even wiring,3,0.3,0,38.571
+faces,"Features only, no fly layer",3,0.3,0,55.714
+faces,"Real fly, busiest = top feature",3,0.5,0,27.143
+faces,"Real fly, random channel order",3,0.5,0,27.857
+faces,Shuffled fly,3,0.5,0,30.0
+faces,Even wiring,3,0.5,0,31.429
+faces,"Features only, no fly layer",3,0.5,0,35.0
+faces,"Real fly, busiest = top feature",5,0.0,0,87.0
+faces,"Real fly, random channel order",5,0.0,0,78.0
+faces,Shuffled fly,5,0.0,0,82.0
+faces,Even wiring,5,0.0,0,84.0
+faces,"Features only, no fly layer",5,0.0,0,88.0
+faces,"Real fly, busiest = top feature",5,0.3,0,44.0
+faces,"Real fly, random channel order",5,0.3,0,56.0
+faces,Shuffled fly,5,0.3,0,52.0
+faces,Even wiring,5,0.3,0,45.0
+faces,"Features only, no fly layer",5,0.3,0,64.0
+faces,"Real fly, busiest = top feature",5,0.5,0,24.0
+faces,"Real fly, random channel order",5,0.5,0,31.0
+faces,Shuffled fly,5,0.5,0,29.0
+faces,Even wiring,5,0.5,0,28.0
+faces,"Features only, no fly layer",5,0.5,0,44.0
+faces,"Real fly, busiest = top feature",1,0.0,1,47.778
+faces,"Real fly, random channel order",1,0.0,1,41.111
+faces,Shuffled fly,1,0.0,1,45.0
+faces,Even wiring,1,0.0,1,40.556
+faces,"Features only, no fly layer",1,0.0,1,47.778
+faces,"Real fly, busiest = top feature",1,0.3,1,22.778
+faces,"Real fly, random channel order",1,0.3,1,22.778
+faces,Shuffled fly,1,0.3,1,22.778
+faces,Even wiring,1,0.3,1,18.889
+faces,"Features only, no fly layer",1,0.3,1,33.889
+faces,"Real fly, busiest = top feature",1,0.5,1,16.667
+faces,"Real fly, random channel order",1,0.5,1,15.556
+faces,Shuffled fly,1,0.5,1,17.778
+faces,Even wiring,1,0.5,1,8.889
+faces,"Features only, no fly layer",1,0.5,1,15.556
+faces,"Real fly, busiest = top feature",2,0.0,1,61.25
+faces,"Real fly, random channel order",2,0.0,1,64.375
+faces,Shuffled fly,2,0.0,1,64.375
+faces,Even wiring,2,0.0,1,63.75
+faces,"Features only, no fly layer",2,0.0,1,71.875
+faces,"Real fly, busiest = top feature",2,0.3,1,24.375
+faces,"Real fly, random channel order",2,0.3,1,28.125
+faces,Shuffled fly,2,0.3,1,24.375
+faces,Even wiring,2,0.3,1,30.625
+faces,"Features only, no fly layer",2,0.3,1,50.0
+faces,"Real fly, busiest = top feature",2,0.5,1,13.125
+faces,"Real fly, random channel order",2,0.5,1,16.875
+faces,Shuffled fly,2,0.5,1,15.0
+faces,Even wiring,2,0.5,1,18.125
+faces,"Features only, no fly layer",2,0.5,1,30.625
+faces,"Real fly, busiest = top feature",3,0.0,1,75.0
+faces,"Real fly, random channel order",3,0.0,1,76.429
+faces,Shuffled fly,3,0.0,1,77.143
+faces,Even wiring,3,0.0,1,77.857
+faces,"Features only, no fly layer",3,0.0,1,80.0
+faces,"Real fly, busiest = top feature",3,0.3,1,34.286
+faces,"Real fly, random channel order",3,0.3,1,27.143
+faces,Shuffled fly,3,0.3,1,35.0
+faces,Even wiring,3,0.3,1,32.857
+faces,"Features only, no fly layer",3,0.3,1,54.286
+faces,"Real fly, busiest = top feature",3,0.5,1,18.571
+faces,"Real fly, random channel order",3,0.5,1,18.571
+faces,Shuffled fly,3,0.5,1,19.286
+faces,Even wiring,3,0.5,1,13.571
+faces,"Features only, no fly layer",3,0.5,1,35.714
+faces,"Real fly, busiest = top feature",5,0.0,1,83.0
+faces,"Real fly, random channel order",5,0.0,1,78.0
+faces,Shuffled fly,5,0.0,1,83.0
+faces,Even wiring,5,0.0,1,77.0
+faces,"Features only, no fly layer",5,0.0,1,89.0
+faces,"Real fly, busiest = top feature",5,0.3,1,29.0
+faces,"Real fly, random channel order",5,0.3,1,21.0
+faces,Shuffled fly,5,0.3,1,27.0
+faces,Even wiring,5,0.3,1,31.0
+faces,"Features only, no fly layer",5,0.3,1,58.0
+faces,"Real fly, busiest = top feature",5,0.5,1,16.0
+faces,"Real fly, random channel order",5,0.5,1,14.0
+faces,Shuffled fly,5,0.5,1,19.0
+faces,Even wiring,5,0.5,1,14.0
+faces,"Features only, no fly layer",5,0.5,1,35.0
+faces,"Real fly, busiest = top feature",1,0.0,2,46.667
+faces,"Real fly, random channel order",1,0.0,2,41.111
+faces,Shuffled fly,1,0.0,2,47.222
+faces,Even wiring,1,0.0,2,43.889
+faces,"Features only, no fly layer",1,0.0,2,49.444
+faces,"Real fly, busiest = top feature",1,0.3,2,25.0
+faces,"Real fly, random channel order",1,0.3,2,18.889
+faces,Shuffled fly,1,0.3,2,27.778
+faces,Even wiring,1,0.3,2,24.444
+faces,"Features only, no fly layer",1,0.3,2,32.778
+faces,"Real fly, busiest = top feature",1,0.5,2,14.444
+faces,"Real fly, random channel order",1,0.5,2,13.333
+faces,Shuffled fly,1,0.5,2,13.889
+faces,Even wiring,1,0.5,2,13.889
+faces,"Features only, no fly layer",1,0.5,2,21.667
+faces,"Real fly, busiest = top feature",2,0.0,2,63.125
+faces,"Real fly, random channel order",2,0.0,2,55.625
+faces,Shuffled fly,2,0.0,2,63.75
+faces,Even wiring,2,0.0,2,61.25
+faces,"Features only, no fly layer",2,0.0,2,65.625
+faces,"Real fly, busiest = top feature",2,0.3,2,31.25
+faces,"Real fly, random channel order",2,0.3,2,28.125
+faces,Shuffled fly,2,0.3,2,31.25
+faces,Even wiring,2,0.3,2,32.5
+faces,"Features only, no fly layer",2,0.3,2,43.75
+faces,"Real fly, busiest = top feature",2,0.5,2,18.125
+faces,"Real fly, random channel order",2,0.5,2,16.25
+faces,Shuffled fly,2,0.5,2,16.875
+faces,Even wiring,2,0.5,2,13.75
+faces,"Features only, no fly layer",2,0.5,2,28.75
+faces,"Real fly, busiest = top feature",3,0.0,2,72.143
+faces,"Real fly, random channel order",3,0.0,2,63.571
+faces,Shuffled fly,3,0.0,2,70.0
+faces,Even wiring,3,0.0,2,69.286
+faces,"Features only, no fly layer",3,0.0,2,73.571
+faces,"Real fly, busiest = top feature",3,0.3,2,38.571
+faces,"Real fly, random channel order",3,0.3,2,29.286
+faces,Shuffled fly,3,0.3,2,37.857
+faces,Even wiring,3,0.3,2,30.714
+faces,"Features only, no fly layer",3,0.3,2,49.286
+faces,"Real fly, busiest = top feature",3,0.5,2,17.143
+faces,"Real fly, random channel order",3,0.5,2,12.857
+faces,Shuffled fly,3,0.5,2,25.0
+faces,Even wiring,3,0.5,2,18.571
+faces,"Features only, no fly layer",3,0.5,2,23.571
+faces,"Real fly, busiest = top feature",5,0.0,2,84.0
+faces,"Real fly, random channel order",5,0.0,2,81.0
+faces,Shuffled fly,5,0.0,2,85.0
+faces,Even wiring,5,0.0,2,72.0
+faces,"Features only, no fly layer",5,0.0,2,90.0
+faces,"Real fly, busiest = top feature",5,0.3,2,42.0
+faces,"Real fly, random channel order",5,0.3,2,36.0
+faces,Shuffled fly,5,0.3,2,45.0
+faces,Even wiring,5,0.3,2,40.0
+faces,"Features only, no fly layer",5,0.3,2,56.0
+faces,"Real fly, busiest = top feature",5,0.5,2,26.0
+faces,"Real fly, random channel order",5,0.5,2,21.0
+faces,Shuffled fly,5,0.5,2,27.0
+faces,Even wiring,5,0.5,2,22.0
+faces,"Features only, no fly layer",5,0.5,2,27.0
+faces,"Real fly, busiest = top feature",1,0.0,3,52.222
+faces,"Real fly, random channel order",1,0.0,3,48.333
+faces,Shuffled fly,1,0.0,3,53.333
+faces,Even wiring,1,0.0,3,52.222
+faces,"Features only, no fly layer",1,0.0,3,61.111
+faces,"Real fly, busiest = top feature",1,0.3,3,31.667
+faces,"Real fly, random channel order",1,0.3,3,36.111
+faces,Shuffled fly,1,0.3,3,33.889
+faces,Even wiring,1,0.3,3,36.111
+faces,"Features only, no fly layer",1,0.3,3,33.889
+faces,"Real fly, busiest = top feature",1,0.5,3,32.778
+faces,"Real fly, random channel order",1,0.5,3,30.0
+faces,Shuffled fly,1,0.5,3,26.667
+faces,Even wiring,1,0.5,3,25.556
+faces,"Features only, no fly layer",1,0.5,3,21.667
+faces,"Real fly, busiest = top feature",2,0.0,3,63.125
+faces,"Real fly, random channel order",2,0.0,3,60.0
+faces,Shuffled fly,2,0.0,3,65.625
+faces,Even wiring,2,0.0,3,62.5
+faces,"Features only, no fly layer",2,0.0,3,75.625
+faces,"Real fly, busiest = top feature",2,0.3,3,40.625
+faces,"Real fly, random channel order",2,0.3,3,33.75
+faces,Shuffled fly,2,0.3,3,40.0
+faces,Even wiring,2,0.3,3,33.125
+faces,"Features only, no fly layer",2,0.3,3,40.625
+faces,"Real fly, busiest = top feature",2,0.5,3,31.875
+faces,"Real fly, random channel order",2,0.5,3,24.375
+faces,Shuffled fly,2,0.5,3,29.375
+faces,Even wiring,2,0.5,3,28.125
+faces,"Features only, no fly layer",2,0.5,3,29.375
+faces,"Real fly, busiest = top feature",3,0.0,3,70.714
+faces,"Real fly, random channel order",3,0.0,3,67.143
+faces,Shuffled fly,3,0.0,3,70.0
+faces,Even wiring,3,0.0,3,70.714
+faces,"Features only, no fly layer",3,0.0,3,77.857
+faces,"Real fly, busiest = top feature",3,0.3,3,42.143
+faces,"Real fly, random channel order",3,0.3,3,37.857
+faces,Shuffled fly,3,0.3,3,43.571
+faces,Even wiring,3,0.3,3,33.571
+faces,"Features only, no fly layer",3,0.3,3,42.143
+faces,"Real fly, busiest = top feature",3,0.5,3,37.143
+faces,"Real fly, random channel order",3,0.5,3,34.286
+faces,Shuffled fly,3,0.5,3,33.571
+faces,Even wiring,3,0.5,3,28.571
+faces,"Features only, no fly layer",3,0.5,3,32.857
+faces,"Real fly, busiest = top feature",5,0.0,3,80.0
+faces,"Real fly, random channel order",5,0.0,3,79.0
+faces,Shuffled fly,5,0.0,3,83.0
+faces,Even wiring,5,0.0,3,83.0
+faces,"Features only, no fly layer",5,0.0,3,89.0
+faces,"Real fly, busiest = top feature",5,0.3,3,44.0
+faces,"Real fly, random channel order",5,0.3,3,44.0
+faces,Shuffled fly,5,0.3,3,46.0
+faces,Even wiring,5,0.3,3,41.0
+faces,"Features only, no fly layer",5,0.3,3,55.0
+faces,"Real fly, busiest = top feature",5,0.5,3,32.0
+faces,"Real fly, random channel order",5,0.5,3,31.0
+faces,Shuffled fly,5,0.5,3,29.0
+faces,Even wiring,5,0.5,3,28.0
+faces,"Features only, no fly layer",5,0.5,3,33.0
+faces,"Real fly, busiest = top feature",1,0.0,4,51.667
+faces,"Real fly, random channel order",1,0.0,4,47.778
+faces,Shuffled fly,1,0.0,4,51.667
+faces,Even wiring,1,0.0,4,47.222
+faces,"Features only, no fly layer",1,0.0,4,57.778
+faces,"Real fly, busiest = top feature",1,0.3,4,30.0
+faces,"Real fly, random channel order",1,0.3,4,18.333
+faces,Shuffled fly,1,0.3,4,27.778
+faces,Even wiring,1,0.3,4,26.111
+faces,"Features only, no fly layer",1,0.3,4,37.222
+faces,"Real fly, busiest = top feature",1,0.5,4,19.444
+faces,"Real fly, random channel order",1,0.5,4,13.333
+faces,Shuffled fly,1,0.5,4,20.556
+faces,Even wiring,1,0.5,4,19.444
+faces,"Features only, no fly layer",1,0.5,4,23.333
+faces,"Real fly, busiest = top feature",2,0.0,4,67.5
+faces,"Real fly, random channel order",2,0.0,4,65.625
+faces,Shuffled fly,2,0.0,4,67.5
+faces,Even wiring,2,0.0,4,67.5
+faces,"Features only, no fly layer",2,0.0,4,76.875
+faces,"Real fly, busiest = top feature",2,0.3,4,28.75
+faces,"Real fly, random channel order",2,0.3,4,24.375
+faces,Shuffled fly,2,0.3,4,30.0
+faces,Even wiring,2,0.3,4,31.875
+faces,"Features only, no fly layer",2,0.3,4,45.0
+faces,"Real fly, busiest = top feature",2,0.5,4,16.25
+faces,"Real fly, random channel order",2,0.5,4,20.625
+faces,Shuffled fly,2,0.5,4,14.375
+faces,Even wiring,2,0.5,4,21.875
+faces,"Features only, no fly layer",2,0.5,4,33.125
+faces,"Real fly, busiest = top feature",3,0.0,4,73.571
+faces,"Real fly, random channel order",3,0.0,4,75.714
+faces,Shuffled fly,3,0.0,4,75.714
+faces,Even wiring,3,0.0,4,68.571
+faces,"Features only, no fly layer",3,0.0,4,74.286
+faces,"Real fly, busiest = top feature",3,0.3,4,32.143
+faces,"Real fly, random channel order",3,0.3,4,25.714
+faces,Shuffled fly,3,0.3,4,29.286
+faces,Even wiring,3,0.3,4,31.429
+faces,"Features only, no fly layer",3,0.3,4,47.143
+faces,"Real fly, busiest = top feature",3,0.5,4,24.286
+faces,"Real fly, random channel order",3,0.5,4,15.0
+faces,Shuffled fly,3,0.5,4,25.714
+faces,Even wiring,3,0.5,4,25.714
+faces,"Features only, no fly layer",3,0.5,4,32.857
+faces,"Real fly, busiest = top feature",5,0.0,4,89.0
+faces,"Real fly, random channel order",5,0.0,4,87.0
+faces,Shuffled fly,5,0.0,4,91.0
+faces,Even wiring,5,0.0,4,85.0
+faces,"Features only, no fly layer",5,0.0,4,93.0
+faces,"Real fly, busiest = top feature",5,0.3,4,36.0
+faces,"Real fly, random channel order",5,0.3,4,27.0
+faces,Shuffled fly,5,0.3,4,32.0
+faces,Even wiring,5,0.3,4,36.0
+faces,"Features only, no fly layer",5,0.3,4,62.0
+faces,"Real fly, busiest = top feature",5,0.5,4,16.0
+faces,"Real fly, random channel order",5,0.5,4,14.0
+faces,Shuffled fly,5,0.5,4,16.0
+faces,Even wiring,5,0.5,4,21.0
+faces,"Features only, no fly layer",5,0.5,4,36.0
+faces,"Real fly, busiest = top feature",1,0.0,5,44.444
+faces,"Real fly, random channel order",1,0.0,5,40.0
+faces,Shuffled fly,1,0.0,5,45.0
+faces,Even wiring,1,0.0,5,41.111
+faces,"Features only, no fly layer",1,0.0,5,54.444
+faces,"Real fly, busiest = top feature",1,0.3,5,22.778
+faces,"Real fly, random channel order",1,0.3,5,22.222
+faces,Shuffled fly,1,0.3,5,21.111
+faces,Even wiring,1,0.3,5,25.556
+faces,"Features only, no fly layer",1,0.3,5,35.0
+faces,"Real fly, busiest = top feature",1,0.5,5,18.333
+faces,"Real fly, random channel order",1,0.5,5,13.889
+faces,Shuffled fly,1,0.5,5,16.667
+faces,Even wiring,1,0.5,5,15.556
+faces,"Features only, no fly layer",1,0.5,5,20.0
+faces,"Real fly, busiest = top feature",2,0.0,5,57.5
+faces,"Real fly, random channel order",2,0.0,5,54.375
+faces,Shuffled fly,2,0.0,5,55.625
+faces,Even wiring,2,0.0,5,52.5
+faces,"Features only, no fly layer",2,0.0,5,68.75
+faces,"Real fly, busiest = top feature",2,0.3,5,35.625
+faces,"Real fly, random channel order",2,0.3,5,37.5
+faces,Shuffled fly,2,0.3,5,41.875
+faces,Even wiring,2,0.3,5,33.75
+faces,"Features only, no fly layer",2,0.3,5,46.875
+faces,"Real fly, busiest = top feature",2,0.5,5,22.5
+faces,"Real fly, random channel order",2,0.5,5,26.875
+faces,Shuffled fly,2,0.5,5,24.375
+faces,Even wiring,2,0.5,5,25.625
+faces,"Features only, no fly layer",2,0.5,5,30.0
+faces,"Real fly, busiest = top feature",3,0.0,5,68.571
+faces,"Real fly, random channel order",3,0.0,5,68.571
+faces,Shuffled fly,3,0.0,5,68.571
+faces,Even wiring,3,0.0,5,70.714
+faces,"Features only, no fly layer",3,0.0,5,80.714
+faces,"Real fly, busiest = top feature",3,0.3,5,37.857
+faces,"Real fly, random channel order",3,0.3,5,40.714
+faces,Shuffled fly,3,0.3,5,38.571
+faces,Even wiring,3,0.3,5,45.0
+faces,"Features only, no fly layer",3,0.3,5,47.143
+faces,"Real fly, busiest = top feature",3,0.5,5,33.571
+faces,"Real fly, random channel order",3,0.5,5,29.286
+faces,Shuffled fly,3,0.5,5,27.857
+faces,Even wiring,3,0.5,5,30.714
+faces,"Features only, no fly layer",3,0.5,5,37.143
+faces,"Real fly, busiest = top feature",5,0.0,5,77.0
+faces,"Real fly, random channel order",5,0.0,5,77.0
+faces,Shuffled fly,5,0.0,5,76.0
+faces,Even wiring,5,0.0,5,74.0
+faces,"Features only, no fly layer",5,0.0,5,86.0
+faces,"Real fly, busiest = top feature",5,0.3,5,47.0
+faces,"Real fly, random channel order",5,0.3,5,56.0
+faces,Shuffled fly,5,0.3,5,50.0
+faces,Even wiring,5,0.3,5,57.0
+faces,"Features only, no fly layer",5,0.3,5,57.0
+faces,"Real fly, busiest = top feature",5,0.5,5,28.0
+faces,"Real fly, random channel order",5,0.5,5,39.0
+faces,Shuffled fly,5,0.5,5,24.0
+faces,Even wiring,5,0.5,5,32.0
+faces,"Features only, no fly layer",5,0.5,5,36.0
+faces,"Real fly, busiest = top feature",1,0.0,6,48.889
+faces,"Real fly, random channel order",1,0.0,6,44.444
+faces,Shuffled fly,1,0.0,6,43.333
+faces,Even wiring,1,0.0,6,43.889
+faces,"Features only, no fly layer",1,0.0,6,51.111
+faces,"Real fly, busiest = top feature",1,0.3,6,26.111
+faces,"Real fly, random channel order",1,0.3,6,20.556
+faces,Shuffled fly,1,0.3,6,22.778
+faces,Even wiring,1,0.3,6,27.778
+faces,"Features only, no fly layer",1,0.3,6,34.444
+faces,"Real fly, busiest = top feature",1,0.5,6,22.222
+faces,"Real fly, random channel order",1,0.5,6,17.222
+faces,Shuffled fly,1,0.5,6,15.556
+faces,Even wiring,1,0.5,6,18.333
+faces,"Features only, no fly layer",1,0.5,6,27.222
+faces,"Real fly, busiest = top feature",2,0.0,6,63.125
+faces,"Real fly, random channel order",2,0.0,6,61.25
+faces,Shuffled fly,2,0.0,6,62.5
+faces,Even wiring,2,0.0,6,63.125
+faces,"Features only, no fly layer",2,0.0,6,66.875
+faces,"Real fly, busiest = top feature",2,0.3,6,33.125
+faces,"Real fly, random channel order",2,0.3,6,28.75
+faces,Shuffled fly,2,0.3,6,33.75
+faces,Even wiring,2,0.3,6,27.5
+faces,"Features only, no fly layer",2,0.3,6,45.0
+faces,"Real fly, busiest = top feature",2,0.5,6,25.625
+faces,"Real fly, random channel order",2,0.5,6,28.75
+faces,Shuffled fly,2,0.5,6,27.5
+faces,Even wiring,2,0.5,6,22.5
+faces,"Features only, no fly layer",2,0.5,6,31.25
+faces,"Real fly, busiest = top feature",3,0.0,6,68.571
+faces,"Real fly, random channel order",3,0.0,6,76.429
+faces,Shuffled fly,3,0.0,6,70.0
+faces,Even wiring,3,0.0,6,72.143
+faces,"Features only, no fly layer",3,0.0,6,82.857
+faces,"Real fly, busiest = top feature",3,0.3,6,30.714
+faces,"Real fly, random channel order",3,0.3,6,38.571
+faces,Shuffled fly,3,0.3,6,29.286
+faces,Even wiring,3,0.3,6,36.429
+faces,"Features only, no fly layer",3,0.3,6,50.0
+faces,"Real fly, busiest = top feature",3,0.5,6,25.714
+faces,"Real fly, random channel order",3,0.5,6,30.0
+faces,Shuffled fly,3,0.5,6,27.857
+faces,Even wiring,3,0.5,6,25.0
+faces,"Features only, no fly layer",3,0.5,6,37.857
+faces,"Real fly, busiest = top feature",5,0.0,6,82.0
+faces,"Real fly, random channel order",5,0.0,6,84.0
+faces,Shuffled fly,5,0.0,6,81.0
+faces,Even wiring,5,0.0,6,79.0
+faces,"Features only, no fly layer",5,0.0,6,88.0
+faces,"Real fly, busiest = top feature",5,0.3,6,43.0
+faces,"Real fly, random channel order",5,0.3,6,47.0
+faces,Shuffled fly,5,0.3,6,41.0
+faces,Even wiring,5,0.3,6,40.0
+faces,"Features only, no fly layer",5,0.3,6,64.0
+faces,"Real fly, busiest = top feature",5,0.5,6,37.0
+faces,"Real fly, random channel order",5,0.5,6,38.0
+faces,Shuffled fly,5,0.5,6,38.0
+faces,Even wiring,5,0.5,6,32.0
+faces,"Features only, no fly layer",5,0.5,6,45.0
+faces,"Real fly, busiest = top feature",1,0.0,7,59.444
+faces,"Real fly, random channel order",1,0.0,7,47.222
+faces,Shuffled fly,1,0.0,7,60.556
+faces,Even wiring,1,0.0,7,48.333
+faces,"Features only, no fly layer",1,0.0,7,63.333
+faces,"Real fly, busiest = top feature",1,0.3,7,31.111
+faces,"Real fly, random channel order",1,0.3,7,18.333
+faces,Shuffled fly,1,0.3,7,29.444
+faces,Even wiring,1,0.3,7,27.778
+faces,"Features only, no fly layer",1,0.3,7,41.111
+faces,"Real fly, busiest = top feature",1,0.5,7,20.0
+faces,"Real fly, random channel order",1,0.5,7,13.889
+faces,Shuffled fly,1,0.5,7,20.0
+faces,Even wiring,1,0.5,7,20.556
+faces,"Features only, no fly layer",1,0.5,7,31.667
+faces,"Real fly, busiest = top feature",2,0.0,7,68.125
+faces,"Real fly, random channel order",2,0.0,7,55.625
+faces,Shuffled fly,2,0.0,7,66.875
+faces,Even wiring,2,0.0,7,58.75
+faces,"Features only, no fly layer",2,0.0,7,71.25
+faces,"Real fly, busiest = top feature",2,0.3,7,32.5
+faces,"Real fly, random channel order",2,0.3,7,26.25
+faces,Shuffled fly,2,0.3,7,28.125
+faces,Even wiring,2,0.3,7,27.5
+faces,"Features only, no fly layer",2,0.3,7,43.125
+faces,"Real fly, busiest = top feature",2,0.5,7,20.0
+faces,"Real fly, random channel order",2,0.5,7,18.125
+faces,Shuffled fly,2,0.5,7,17.5
+faces,Even wiring,2,0.5,7,16.25
+faces,"Features only, no fly layer",2,0.5,7,30.0
+faces,"Real fly, busiest = top feature",3,0.0,7,69.286
+faces,"Real fly, random channel order",3,0.0,7,62.143
+faces,Shuffled fly,3,0.0,7,70.714
+faces,Even wiring,3,0.0,7,62.857
+faces,"Features only, no fly layer",3,0.0,7,76.429
+faces,"Real fly, busiest = top feature",3,0.3,7,38.571
+faces,"Real fly, random channel order",3,0.3,7,22.143
+faces,Shuffled fly,3,0.3,7,37.143
+faces,Even wiring,3,0.3,7,25.0
+faces,"Features only, no fly layer",3,0.3,7,48.571
+faces,"Real fly, busiest = top feature",3,0.5,7,19.286
+faces,"Real fly, random channel order",3,0.5,7,19.286
+faces,Shuffled fly,3,0.5,7,26.429
+faces,Even wiring,3,0.5,7,17.857
+faces,"Features only, no fly layer",3,0.5,7,32.143
+faces,"Real fly, busiest = top feature",5,0.0,7,83.0
+faces,"Real fly, random channel order",5,0.0,7,81.0
+faces,Shuffled fly,5,0.0,7,85.0
+faces,Even wiring,5,0.0,7,84.0
+faces,"Features only, no fly layer",5,0.0,7,89.0
+faces,"Real fly, busiest = top feature",5,0.3,7,39.0
+faces,"Real fly, random channel order",5,0.3,7,31.0
+faces,Shuffled fly,5,0.3,7,37.0
+faces,Even wiring,5,0.3,7,36.0
+faces,"Features only, no fly layer",5,0.3,7,57.0
+faces,"Real fly, busiest = top feature",5,0.5,7,22.0
+faces,"Real fly, random channel order",5,0.5,7,17.0
+faces,Shuffled fly,5,0.5,7,18.0
+faces,Even wiring,5,0.5,7,23.0
+faces,"Features only, no fly layer",5,0.5,7,43.0
+faces,"Real fly, busiest = top feature",1,0.0,8,45.556
+faces,"Real fly, random channel order",1,0.0,8,46.667
+faces,Shuffled fly,1,0.0,8,45.556
+faces,Even wiring,1,0.0,8,50.556
+faces,"Features only, no fly layer",1,0.0,8,49.444
+faces,"Real fly, busiest = top feature",1,0.3,8,38.333
+faces,"Real fly, random channel order",1,0.3,8,30.0
+faces,Shuffled fly,1,0.3,8,39.444
+faces,Even wiring,1,0.3,8,30.556
+faces,"Features only, no fly layer",1,0.3,8,37.778
+faces,"Real fly, busiest = top feature",1,0.5,8,20.556
+faces,"Real fly, random channel order",1,0.5,8,21.111
+faces,Shuffled fly,1,0.5,8,26.667
+faces,Even wiring,1,0.5,8,21.111
+faces,"Features only, no fly layer",1,0.5,8,23.333
+faces,"Real fly, busiest = top feature",2,0.0,8,57.5
+faces,"Real fly, random channel order",2,0.0,8,56.875
+faces,Shuffled fly,2,0.0,8,58.125
+faces,Even wiring,2,0.0,8,58.75
+faces,"Features only, no fly layer",2,0.0,8,61.25
+faces,"Real fly, busiest = top feature",2,0.3,8,33.125
+faces,"Real fly, random channel order",2,0.3,8,34.375
+faces,Shuffled fly,2,0.3,8,36.25
+faces,Even wiring,2,0.3,8,30.625
+faces,"Features only, no fly layer",2,0.3,8,39.375
+faces,"Real fly, busiest = top feature",2,0.5,8,21.25
+faces,"Real fly, random channel order",2,0.5,8,21.25
+faces,Shuffled fly,2,0.5,8,26.875
+faces,Even wiring,2,0.5,8,18.125
+faces,"Features only, no fly layer",2,0.5,8,23.75
+faces,"Real fly, busiest = top feature",3,0.0,8,75.0
+faces,"Real fly, random channel order",3,0.0,8,71.429
+faces,Shuffled fly,3,0.0,8,69.286
+faces,Even wiring,3,0.0,8,71.429
+faces,"Features only, no fly layer",3,0.0,8,73.571
+faces,"Real fly, busiest = top feature",3,0.3,8,50.714
+faces,"Real fly, random channel order",3,0.3,8,40.714
+faces,Shuffled fly,3,0.3,8,48.571
+faces,Even wiring,3,0.3,8,40.714
+faces,"Features only, no fly layer",3,0.3,8,50.0
+faces,"Real fly, busiest = top feature",3,0.5,8,30.0
+faces,"Real fly, random channel order",3,0.5,8,22.857
+faces,Shuffled fly,3,0.5,8,35.714
+faces,Even wiring,3,0.5,8,22.143
+faces,"Features only, no fly layer",3,0.5,8,29.286
+faces,"Real fly, busiest = top feature",5,0.0,8,87.0
+faces,"Real fly, random channel order",5,0.0,8,84.0
+faces,Shuffled fly,5,0.0,8,86.0
+faces,Even wiring,5,0.0,8,85.0
+faces,"Features only, no fly layer",5,0.0,8,92.0
+faces,"Real fly, busiest = top feature",5,0.3,8,66.0
+faces,"Real fly, random channel order",5,0.3,8,48.0
+faces,Shuffled fly,5,0.3,8,55.0
+faces,Even wiring,5,0.3,8,50.0
+faces,"Features only, no fly layer",5,0.3,8,57.0
+faces,"Real fly, busiest = top feature",5,0.5,8,36.0
+faces,"Real fly, random channel order",5,0.5,8,26.0
+faces,Shuffled fly,5,0.5,8,34.0
+faces,Even wiring,5,0.5,8,25.0
+faces,"Features only, no fly layer",5,0.5,8,37.0
+faces,"Real fly, busiest = top feature",1,0.0,9,50.556
+faces,"Real fly, random channel order",1,0.0,9,47.222
+faces,Shuffled fly,1,0.0,9,52.222
+faces,Even wiring,1,0.0,9,45.556
+faces,"Features only, no fly layer",1,0.0,9,55.556
+faces,"Real fly, busiest = top feature",1,0.3,9,24.444
+faces,"Real fly, random channel order",1,0.3,9,21.111
+faces,Shuffled fly,1,0.3,9,27.222
+faces,Even wiring,1,0.3,9,21.111
+faces,"Features only, no fly layer",1,0.3,9,28.333
+faces,"Real fly, busiest = top feature",1,0.5,9,15.0
+faces,"Real fly, random channel order",1,0.5,9,13.889
+faces,Shuffled fly,1,0.5,9,16.667
+faces,Even wiring,1,0.5,9,17.222
+faces,"Features only, no fly layer",1,0.5,9,18.889
+faces,"Real fly, busiest = top feature",2,0.0,9,63.75
+faces,"Real fly, random channel order",2,0.0,9,60.0
+faces,Shuffled fly,2,0.0,9,62.5
+faces,Even wiring,2,0.0,9,61.875
+faces,"Features only, no fly layer",2,0.0,9,73.125
+faces,"Real fly, busiest = top feature",2,0.3,9,25.625
+faces,"Real fly, random channel order",2,0.3,9,21.875
+faces,Shuffled fly,2,0.3,9,30.625
+faces,Even wiring,2,0.3,9,23.125
+faces,"Features only, no fly layer",2,0.3,9,33.75
+faces,"Real fly, busiest = top feature",2,0.5,9,19.375
+faces,"Real fly, random channel order",2,0.5,9,16.25
+faces,Shuffled fly,2,0.5,9,22.5
+faces,Even wiring,2,0.5,9,20.625
+faces,"Features only, no fly layer",2,0.5,9,16.25
+faces,"Real fly, busiest = top feature",3,0.0,9,69.286
+faces,"Real fly, random channel order",3,0.0,9,65.714
+faces,Shuffled fly,3,0.0,9,72.857
+faces,Even wiring,3,0.0,9,65.0
+faces,"Features only, no fly layer",3,0.0,9,82.143
+faces,"Real fly, busiest = top feature",3,0.3,9,27.857
+faces,"Real fly, random channel order",3,0.3,9,27.857
+faces,Shuffled fly,3,0.3,9,35.0
+faces,Even wiring,3,0.3,9,30.0
+faces,"Features only, no fly layer",3,0.3,9,37.857
+faces,"Real fly, busiest = top feature",3,0.5,9,19.286
+faces,"Real fly, random channel order",3,0.5,9,15.714
+faces,Shuffled fly,3,0.5,9,22.143
+faces,Even wiring,3,0.5,9,20.0
+faces,"Features only, no fly layer",3,0.5,9,18.571
+faces,"Real fly, busiest = top feature",5,0.0,9,74.0
+faces,"Real fly, random channel order",5,0.0,9,71.0
+faces,Shuffled fly,5,0.0,9,79.0
+faces,Even wiring,5,0.0,9,72.0
+faces,"Features only, no fly layer",5,0.0,9,85.0
+faces,"Real fly, busiest = top feature",5,0.3,9,28.0
+faces,"Real fly, random channel order",5,0.3,9,26.0
+faces,Shuffled fly,5,0.3,9,32.0
+faces,Even wiring,5,0.3,9,31.0
+faces,"Features only, no fly layer",5,0.3,9,31.0
+faces,"Real fly, busiest = top feature",5,0.5,9,22.0
+faces,"Real fly, random channel order",5,0.5,9,18.0
+faces,Shuffled fly,5,0.5,9,21.0
+faces,Even wiring,5,0.5,9,20.0
+faces,"Features only, no fly layer",5,0.5,9,15.0
+faces,"Real fly, busiest = top feature",1,0.0,10,50.0
+faces,"Real fly, random channel order",1,0.0,10,47.778
+faces,Shuffled fly,1,0.0,10,45.0
+faces,Even wiring,1,0.0,10,43.333
+faces,"Features only, no fly layer",1,0.0,10,56.111
+faces,"Real fly, busiest = top feature",1,0.3,10,20.556
+faces,"Real fly, random channel order",1,0.3,10,26.111
+faces,Shuffled fly,1,0.3,10,18.333
+faces,Even wiring,1,0.3,10,18.889
+faces,"Features only, no fly layer",1,0.3,10,30.556
+faces,"Real fly, busiest = top feature",1,0.5,10,14.444
+faces,"Real fly, random channel order",1,0.5,10,18.333
+faces,Shuffled fly,1,0.5,10,17.222
+faces,Even wiring,1,0.5,10,15.0
+faces,"Features only, no fly layer",1,0.5,10,21.111
+faces,"Real fly, busiest = top feature",2,0.0,10,64.375
+faces,"Real fly, random channel order",2,0.0,10,55.625
+faces,Shuffled fly,2,0.0,10,61.25
+faces,Even wiring,2,0.0,10,58.125
+faces,"Features only, no fly layer",2,0.0,10,67.5
+faces,"Real fly, busiest = top feature",2,0.3,10,25.0
+faces,"Real fly, random channel order",2,0.3,10,24.375
+faces,Shuffled fly,2,0.3,10,28.125
+faces,Even wiring,2,0.3,10,25.625
+faces,"Features only, no fly layer",2,0.3,10,43.75
+faces,"Real fly, busiest = top feature",2,0.5,10,18.125
+faces,"Real fly, random channel order",2,0.5,10,10.0
+faces,Shuffled fly,2,0.5,10,20.0
+faces,Even wiring,2,0.5,10,17.5
+faces,"Features only, no fly layer",2,0.5,10,22.5
+faces,"Real fly, busiest = top feature",3,0.0,10,73.571
+faces,"Real fly, random channel order",3,0.0,10,79.286
+faces,Shuffled fly,3,0.0,10,75.714
+faces,Even wiring,3,0.0,10,74.286
+faces,"Features only, no fly layer",3,0.0,10,85.0
+faces,"Real fly, busiest = top feature",3,0.3,10,28.571
+faces,"Real fly, random channel order",3,0.3,10,26.429
+faces,Shuffled fly,3,0.3,10,27.143
+faces,Even wiring,3,0.3,10,35.0
+faces,"Features only, no fly layer",3,0.3,10,47.143
+faces,"Real fly, busiest = top feature",3,0.5,10,17.143
+faces,"Real fly, random channel order",3,0.5,10,12.143
+faces,Shuffled fly,3,0.5,10,19.286
+faces,Even wiring,3,0.5,10,20.714
+faces,"Features only, no fly layer",3,0.5,10,35.714
+faces,"Real fly, busiest = top feature",5,0.0,10,80.0
+faces,"Real fly, random channel order",5,0.0,10,78.0
+faces,Shuffled fly,5,0.0,10,84.0
+faces,Even wiring,5,0.0,10,84.0
+faces,"Features only, no fly layer",5,0.0,10,88.0
+faces,"Real fly, busiest = top feature",5,0.3,10,34.0
+faces,"Real fly, random channel order",5,0.3,10,32.0
+faces,Shuffled fly,5,0.3,10,36.0
+faces,Even wiring,5,0.3,10,37.0
+faces,"Features only, no fly layer",5,0.3,10,49.0
+faces,"Real fly, busiest = top feature",5,0.5,10,21.0
+faces,"Real fly, random channel order",5,0.5,10,17.0
+faces,Shuffled fly,5,0.5,10,22.0
+faces,Even wiring,5,0.5,10,20.0
+faces,"Features only, no fly layer",5,0.5,10,36.0
+faces,"Real fly, busiest = top feature",1,0.0,11,50.0
+faces,"Real fly, random channel order",1,0.0,11,42.778
+faces,Shuffled fly,1,0.0,11,48.333
+faces,Even wiring,1,0.0,11,46.111
+faces,"Features only, no fly layer",1,0.0,11,58.333
+faces,"Real fly, busiest = top feature",1,0.3,11,26.111
+faces,"Real fly, random channel order",1,0.3,11,30.556
+faces,Shuffled fly,1,0.3,11,28.333
+faces,Even wiring,1,0.3,11,33.889
+faces,"Features only, no fly layer",1,0.3,11,38.333
+faces,"Real fly, busiest = top feature",1,0.5,11,17.778
+faces,"Real fly, random channel order",1,0.5,11,22.778
+faces,Shuffled fly,1,0.5,11,16.667
+faces,Even wiring,1,0.5,11,21.111
+faces,"Features only, no fly layer",1,0.5,11,20.0
+faces,"Real fly, busiest = top feature",2,0.0,11,63.125
+faces,"Real fly, random channel order",2,0.0,11,62.5
+faces,Shuffled fly,2,0.0,11,61.875
+faces,Even wiring,2,0.0,11,63.75
+faces,"Features only, no fly layer",2,0.0,11,68.125
+faces,"Real fly, busiest = top feature",2,0.3,11,28.125
+faces,"Real fly, random channel order",2,0.3,11,30.625
+faces,Shuffled fly,2,0.3,11,26.875
+faces,Even wiring,2,0.3,11,34.375
+faces,"Features only, no fly layer",2,0.3,11,50.625
+faces,"Real fly, busiest = top feature",2,0.5,11,18.125
+faces,"Real fly, random channel order",2,0.5,11,25.0
+faces,Shuffled fly,2,0.5,11,20.625
+faces,Even wiring,2,0.5,11,17.5
+faces,"Features only, no fly layer",2,0.5,11,31.25
+faces,"Real fly, busiest = top feature",3,0.0,11,70.714
+faces,"Real fly, random channel order",3,0.0,11,67.143
+faces,Shuffled fly,3,0.0,11,65.0
+faces,Even wiring,3,0.0,11,57.143
+faces,"Features only, no fly layer",3,0.0,11,70.714
+faces,"Real fly, busiest = top feature",3,0.3,11,34.286
+faces,"Real fly, random channel order",3,0.3,11,35.714
+faces,Shuffled fly,3,0.3,11,32.857
+faces,Even wiring,3,0.3,11,37.857
+faces,"Features only, no fly layer",3,0.3,11,45.0
+faces,"Real fly, busiest = top feature",3,0.5,11,17.143
+faces,"Real fly, random channel order",3,0.5,11,21.429
+faces,Shuffled fly,3,0.5,11,16.429
+faces,Even wiring,3,0.5,11,27.857
+faces,"Features only, no fly layer",3,0.5,11,35.714
+faces,"Real fly, busiest = top feature",5,0.0,11,75.0
+faces,"Real fly, random channel order",5,0.0,11,80.0
+faces,Shuffled fly,5,0.0,11,77.0
+faces,Even wiring,5,0.0,11,74.0
+faces,"Features only, no fly layer",5,0.0,11,85.0
+faces,"Real fly, busiest = top feature",5,0.3,11,30.0
+faces,"Real fly, random channel order",5,0.3,11,32.0
+faces,Shuffled fly,5,0.3,11,33.0
+faces,Even wiring,5,0.3,11,44.0
+faces,"Features only, no fly layer",5,0.3,11,62.0
+faces,"Real fly, busiest = top feature",5,0.5,11,19.0
+faces,"Real fly, random channel order",5,0.5,11,19.0
+faces,Shuffled fly,5,0.5,11,18.0
+faces,Even wiring,5,0.5,11,21.0
+faces,"Features only, no fly layer",5,0.5,11,39.0
+faces,"Real fly, busiest = top feature",1,0.0,12,47.778
+faces,"Real fly, random channel order",1,0.0,12,42.778
+faces,Shuffled fly,1,0.0,12,50.0
+faces,Even wiring,1,0.0,12,46.667
+faces,"Features only, no fly layer",1,0.0,12,55.556
+faces,"Real fly, busiest = top feature",1,0.3,12,23.889
+faces,"Real fly, random channel order",1,0.3,12,31.667
+faces,Shuffled fly,1,0.3,12,23.889
+faces,Even wiring,1,0.3,12,20.556
+faces,"Features only, no fly layer",1,0.3,12,29.444
+faces,"Real fly, busiest = top feature",1,0.5,12,15.556
+faces,"Real fly, random channel order",1,0.5,12,25.556
+faces,Shuffled fly,1,0.5,12,20.0
+faces,Even wiring,1,0.5,12,16.667
+faces,"Features only, no fly layer",1,0.5,12,21.111
+faces,"Real fly, busiest = top feature",2,0.0,12,61.25
+faces,"Real fly, random channel order",2,0.0,12,61.875
+faces,Shuffled fly,2,0.0,12,61.875
+faces,Even wiring,2,0.0,12,60.0
+faces,"Features only, no fly layer",2,0.0,12,66.875
+faces,"Real fly, busiest = top feature",2,0.3,12,33.75
+faces,"Real fly, random channel order",2,0.3,12,40.0
+faces,Shuffled fly,2,0.3,12,27.5
+faces,Even wiring,2,0.3,12,21.25
+faces,"Features only, no fly layer",2,0.3,12,43.75
+faces,"Real fly, busiest = top feature",2,0.5,12,27.5
+faces,"Real fly, random channel order",2,0.5,12,26.25
+faces,Shuffled fly,2,0.5,12,25.0
+faces,Even wiring,2,0.5,12,18.75
+faces,"Features only, no fly layer",2,0.5,12,34.375
+faces,"Real fly, busiest = top feature",3,0.0,12,70.0
+faces,"Real fly, random channel order",3,0.0,12,66.429
+faces,Shuffled fly,3,0.0,12,75.0
+faces,Even wiring,3,0.0,12,67.143
+faces,"Features only, no fly layer",3,0.0,12,78.571
+faces,"Real fly, busiest = top feature",3,0.3,12,38.571
+faces,"Real fly, random channel order",3,0.3,12,37.143
+faces,Shuffled fly,3,0.3,12,35.0
+faces,Even wiring,3,0.3,12,32.857
+faces,"Features only, no fly layer",3,0.3,12,47.857
+faces,"Real fly, busiest = top feature",3,0.5,12,30.0
+faces,"Real fly, random channel order",3,0.5,12,26.429
+faces,Shuffled fly,3,0.5,12,27.857
+faces,Even wiring,3,0.5,12,23.571
+faces,"Features only, no fly layer",3,0.5,12,35.714
+faces,"Real fly, busiest = top feature",5,0.0,12,74.0
+faces,"Real fly, random channel order",5,0.0,12,73.0
+faces,Shuffled fly,5,0.0,12,74.0
+faces,Even wiring,5,0.0,12,78.0
+faces,"Features only, no fly layer",5,0.0,12,85.0
+faces,"Real fly, busiest = top feature",5,0.3,12,41.0
+faces,"Real fly, random channel order",5,0.3,12,54.0
+faces,Shuffled fly,5,0.3,12,41.0
+faces,Even wiring,5,0.3,12,34.0
+faces,"Features only, no fly layer",5,0.3,12,56.0
+faces,"Real fly, busiest = top feature",5,0.5,12,30.0
+faces,"Real fly, random channel order",5,0.5,12,32.0
+faces,Shuffled fly,5,0.5,12,25.0
+faces,Even wiring,5,0.5,12,20.0
+faces,"Features only, no fly layer",5,0.5,12,42.0
+faces,"Real fly, busiest = top feature",1,0.0,13,55.0
+faces,"Real fly, random channel order",1,0.0,13,51.667
+faces,Shuffled fly,1,0.0,13,55.0
+faces,Even wiring,1,0.0,13,48.889
+faces,"Features only, no fly layer",1,0.0,13,60.556
+faces,"Real fly, busiest = top feature",1,0.3,13,34.444
+faces,"Real fly, random channel order",1,0.3,13,33.889
+faces,Shuffled fly,1,0.3,13,33.889
+faces,Even wiring,1,0.3,13,28.333
+faces,"Features only, no fly layer",1,0.3,13,33.333
+faces,"Real fly, busiest = top feature",1,0.5,13,23.333
+faces,"Real fly, random channel order",1,0.5,13,20.0
+faces,Shuffled fly,1,0.5,13,23.889
+faces,Even wiring,1,0.5,13,18.333
+faces,"Features only, no fly layer",1,0.5,13,18.889
+faces,"Real fly, busiest = top feature",2,0.0,13,67.5
+faces,"Real fly, random channel order",2,0.0,13,63.75
+faces,Shuffled fly,2,0.0,13,69.375
+faces,Even wiring,2,0.0,13,59.375
+faces,"Features only, no fly layer",2,0.0,13,65.625
+faces,"Real fly, busiest = top feature",2,0.3,13,33.125
+faces,"Real fly, random channel order",2,0.3,13,30.0
+faces,Shuffled fly,2,0.3,13,34.375
+faces,Even wiring,2,0.3,13,26.25
+faces,"Features only, no fly layer",2,0.3,13,38.125
+faces,"Real fly, busiest = top feature",2,0.5,13,22.5
+faces,"Real fly, random channel order",2,0.5,13,16.25
+faces,Shuffled fly,2,0.5,13,22.5
+faces,Even wiring,2,0.5,13,16.875
+faces,"Features only, no fly layer",2,0.5,13,24.375
+faces,"Real fly, busiest = top feature",3,0.0,13,68.571
+faces,"Real fly, random channel order",3,0.0,13,66.429
+faces,Shuffled fly,3,0.0,13,72.143
+faces,Even wiring,3,0.0,13,69.286
+faces,"Features only, no fly layer",3,0.0,13,84.286
+faces,"Real fly, busiest = top feature",3,0.3,13,35.714
+faces,"Real fly, random channel order",3,0.3,13,27.857
+faces,Shuffled fly,3,0.3,13,40.0
+faces,Even wiring,3,0.3,13,32.857
+faces,"Features only, no fly layer",3,0.3,13,42.143
+faces,"Real fly, busiest = top feature",3,0.5,13,26.429
+faces,"Real fly, random channel order",3,0.5,13,17.857
+faces,Shuffled fly,3,0.5,13,24.286
+faces,Even wiring,3,0.5,13,22.857
+faces,"Features only, no fly layer",3,0.5,13,29.286
+faces,"Real fly, busiest = top feature",5,0.0,13,88.0
+faces,"Real fly, random channel order",5,0.0,13,89.0
+faces,Shuffled fly,5,0.0,13,87.0
+faces,Even wiring,5,0.0,13,88.0
+faces,"Features only, no fly layer",5,0.0,13,93.0
+faces,"Real fly, busiest = top feature",5,0.3,13,46.0
+faces,"Real fly, random channel order",5,0.3,13,40.0
+faces,Shuffled fly,5,0.3,13,48.0
+faces,Even wiring,5,0.3,13,46.0
+faces,"Features only, no fly layer",5,0.3,13,59.0
+faces,"Real fly, busiest = top feature",5,0.5,13,29.0
+faces,"Real fly, random channel order",5,0.5,13,22.0
+faces,Shuffled fly,5,0.5,13,37.0
+faces,Even wiring,5,0.5,13,29.0
+faces,"Features only, no fly layer",5,0.5,13,32.0
+faces,"Real fly, busiest = top feature",1,0.0,14,50.556
+faces,"Real fly, random channel order",1,0.0,14,50.556
+faces,Shuffled fly,1,0.0,14,56.111
+faces,Even wiring,1,0.0,14,50.556
+faces,"Features only, no fly layer",1,0.0,14,54.444
+faces,"Real fly, busiest = top feature",1,0.3,14,31.667
+faces,"Real fly, random channel order",1,0.3,14,27.778
+faces,Shuffled fly,1,0.3,14,28.889
+faces,Even wiring,1,0.3,14,36.667
+faces,"Features only, no fly layer",1,0.3,14,31.667
+faces,"Real fly, busiest = top feature",1,0.5,14,26.667
+faces,"Real fly, random channel order",1,0.5,14,22.222
+faces,Shuffled fly,1,0.5,14,27.778
+faces,Even wiring,1,0.5,14,25.0
+faces,"Features only, no fly layer",1,0.5,14,17.222
+faces,"Real fly, busiest = top feature",2,0.0,14,73.75
+faces,"Real fly, random channel order",2,0.0,14,67.5
+faces,Shuffled fly,2,0.0,14,71.875
+faces,Even wiring,2,0.0,14,66.875
+faces,"Features only, no fly layer",2,0.0,14,70.625
+faces,"Real fly, busiest = top feature",2,0.3,14,36.25
+faces,"Real fly, random channel order",2,0.3,14,36.875
+faces,Shuffled fly,2,0.3,14,41.25
+faces,Even wiring,2,0.3,14,43.75
+faces,"Features only, no fly layer",2,0.3,14,41.875
+faces,"Real fly, busiest = top feature",2,0.5,14,29.375
+faces,"Real fly, random channel order",2,0.5,14,25.0
+faces,Shuffled fly,2,0.5,14,29.375
+faces,Even wiring,2,0.5,14,28.75
+faces,"Features only, no fly layer",2,0.5,14,25.0
+faces,"Real fly, busiest = top feature",3,0.0,14,76.429
+faces,"Real fly, random channel order",3,0.0,14,72.143
+faces,Shuffled fly,3,0.0,14,77.857
+faces,Even wiring,3,0.0,14,75.0
+faces,"Features only, no fly layer",3,0.0,14,79.286
+faces,"Real fly, busiest = top feature",3,0.3,14,34.286
+faces,"Real fly, random channel order",3,0.3,14,27.143
+faces,Shuffled fly,3,0.3,14,36.429
+faces,Even wiring,3,0.3,14,32.143
+faces,"Features only, no fly layer",3,0.3,14,36.429
+faces,"Real fly, busiest = top feature",3,0.5,14,20.714
+faces,"Real fly, random channel order",3,0.5,14,20.0
+faces,Shuffled fly,3,0.5,14,21.429
+faces,Even wiring,3,0.5,14,26.429
+faces,"Features only, no fly layer",3,0.5,14,25.714
+faces,"Real fly, busiest = top feature",5,0.0,14,85.0
+faces,"Real fly, random channel order",5,0.0,14,85.0
+faces,Shuffled fly,5,0.0,14,83.0
+faces,Even wiring,5,0.0,14,80.0
+faces,"Features only, no fly layer",5,0.0,14,89.0
+faces,"Real fly, busiest = top feature",5,0.3,14,50.0
+faces,"Real fly, random channel order",5,0.3,14,41.0
+faces,Shuffled fly,5,0.3,14,47.0
+faces,Even wiring,5,0.3,14,50.0
+faces,"Features only, no fly layer",5,0.3,14,47.0
+faces,"Real fly, busiest = top feature",5,0.5,14,37.0
+faces,"Real fly, random channel order",5,0.5,14,32.0
+faces,Shuffled fly,5,0.5,14,30.0
+faces,Even wiring,5,0.5,14,35.0
+faces,"Features only, no fly layer",5,0.5,14,29.0
+faces,"Real fly, busiest = top feature",1,0.0,15,61.111
+faces,"Real fly, random channel order",1,0.0,15,57.778
+faces,Shuffled fly,1,0.0,15,63.889
+faces,Even wiring,1,0.0,15,59.444
+faces,"Features only, no fly layer",1,0.0,15,57.778
+faces,"Real fly, busiest = top feature",1,0.3,15,37.222
+faces,"Real fly, random channel order",1,0.3,15,37.222
+faces,Shuffled fly,1,0.3,15,43.333
+faces,Even wiring,1,0.3,15,38.889
+faces,"Features only, no fly layer",1,0.3,15,32.222
+faces,"Real fly, busiest = top feature",1,0.5,15,19.444
+faces,"Real fly, random channel order",1,0.5,15,33.333
+faces,Shuffled fly,1,0.5,15,24.444
+faces,Even wiring,1,0.5,15,24.444
+faces,"Features only, no fly layer",1,0.5,15,22.222
+faces,"Real fly, busiest = top feature",2,0.0,15,66.25
+faces,"Real fly, random channel order",2,0.0,15,65.625
+faces,Shuffled fly,2,0.0,15,68.75
+faces,Even wiring,2,0.0,15,70.0
+faces,"Features only, no fly layer",2,0.0,15,73.75
+faces,"Real fly, busiest = top feature",2,0.3,15,50.0
+faces,"Real fly, random channel order",2,0.3,15,53.75
+faces,Shuffled fly,2,0.3,15,48.125
+faces,Even wiring,2,0.3,15,55.0
+faces,"Features only, no fly layer",2,0.3,15,39.375
+faces,"Real fly, busiest = top feature",2,0.5,15,25.0
+faces,"Real fly, random channel order",2,0.5,15,40.0
+faces,Shuffled fly,2,0.5,15,27.5
+faces,Even wiring,2,0.5,15,28.125
+faces,"Features only, no fly layer",2,0.5,15,24.375
+faces,"Real fly, busiest = top feature",3,0.0,15,77.143
+faces,"Real fly, random channel order",3,0.0,15,73.571
+faces,Shuffled fly,3,0.0,15,75.0
+faces,Even wiring,3,0.0,15,76.429
+faces,"Features only, no fly layer",3,0.0,15,77.857
+faces,"Real fly, busiest = top feature",3,0.3,15,45.0
+faces,"Real fly, random channel order",3,0.3,15,49.286
+faces,Shuffled fly,3,0.3,15,45.714
+faces,Even wiring,3,0.3,15,46.429
+faces,"Features only, no fly layer",3,0.3,15,43.571
+faces,"Real fly, busiest = top feature",3,0.5,15,21.429
+faces,"Real fly, random channel order",3,0.5,15,31.429
+faces,Shuffled fly,3,0.5,15,26.429
+faces,Even wiring,3,0.5,15,21.429
+faces,"Features only, no fly layer",3,0.5,15,25.714
+faces,"Real fly, busiest = top feature",5,0.0,15,87.0
+faces,"Real fly, random channel order",5,0.0,15,85.0
+faces,Shuffled fly,5,0.0,15,86.0
+faces,Even wiring,5,0.0,15,83.0
+faces,"Features only, no fly layer",5,0.0,15,90.0
+faces,"Real fly, busiest = top feature",5,0.3,15,51.0
+faces,"Real fly, random channel order",5,0.3,15,63.0
+faces,Shuffled fly,5,0.3,15,61.0
+faces,Even wiring,5,0.3,15,56.0
+faces,"Features only, no fly layer",5,0.3,15,46.0
+faces,"Real fly, busiest = top feature",5,0.5,15,19.0
+faces,"Real fly, random channel order",5,0.5,15,39.0
+faces,Shuffled fly,5,0.5,15,31.0
+faces,Even wiring,5,0.5,15,21.0
+faces,"Features only, no fly layer",5,0.5,15,33.0
+faces,"Real fly, busiest = top feature",1,0.0,16,45.556
+faces,"Real fly, random channel order",1,0.0,16,45.556
+faces,Shuffled fly,1,0.0,16,47.222
+faces,Even wiring,1,0.0,16,42.222
+faces,"Features only, no fly layer",1,0.0,16,53.889
+faces,"Real fly, busiest = top feature",1,0.3,16,23.333
+faces,"Real fly, random channel order",1,0.3,16,20.556
+faces,Shuffled fly,1,0.3,16,26.111
+faces,Even wiring,1,0.3,16,21.667
+faces,"Features only, no fly layer",1,0.3,16,35.0
+faces,"Real fly, busiest = top feature",1,0.5,16,18.333
+faces,"Real fly, random channel order",1,0.5,16,20.556
+faces,Shuffled fly,1,0.5,16,21.111
+faces,Even wiring,1,0.5,16,19.444
+faces,"Features only, no fly layer",1,0.5,16,25.0
+faces,"Real fly, busiest = top feature",2,0.0,16,67.5
+faces,"Real fly, random channel order",2,0.0,16,69.375
+faces,Shuffled fly,2,0.0,16,69.375
+faces,Even wiring,2,0.0,16,66.25
+faces,"Features only, no fly layer",2,0.0,16,79.375
+faces,"Real fly, busiest = top feature",2,0.3,16,35.625
+faces,"Real fly, random channel order",2,0.3,16,33.125
+faces,Shuffled fly,2,0.3,16,43.75
+faces,Even wiring,2,0.3,16,35.0
+faces,"Features only, no fly layer",2,0.3,16,51.875
+faces,"Real fly, busiest = top feature",2,0.5,16,23.75
+faces,"Real fly, random channel order",2,0.5,16,23.125
+faces,Shuffled fly,2,0.5,16,25.0
+faces,Even wiring,2,0.5,16,21.875
+faces,"Features only, no fly layer",2,0.5,16,25.625
+faces,"Real fly, busiest = top feature",3,0.0,16,68.571
+faces,"Real fly, random channel order",3,0.0,16,73.571
+faces,Shuffled fly,3,0.0,16,68.571
+faces,Even wiring,3,0.0,16,70.714
+faces,"Features only, no fly layer",3,0.0,16,78.571
+faces,"Real fly, busiest = top feature",3,0.3,16,27.857
+faces,"Real fly, random channel order",3,0.3,16,35.714
+faces,Shuffled fly,3,0.3,16,29.286
+faces,Even wiring,3,0.3,16,32.143
+faces,"Features only, no fly layer",3,0.3,16,40.714
+faces,"Real fly, busiest = top feature",3,0.5,16,17.143
+faces,"Real fly, random channel order",3,0.5,16,21.429
+faces,Shuffled fly,3,0.5,16,20.714
+faces,Even wiring,3,0.5,16,17.857
+faces,"Features only, no fly layer",3,0.5,16,27.857
+faces,"Real fly, busiest = top feature",5,0.0,16,81.0
+faces,"Real fly, random channel order",5,0.0,16,86.0
+faces,Shuffled fly,5,0.0,16,81.0
+faces,Even wiring,5,0.0,16,80.0
+faces,"Features only, no fly layer",5,0.0,16,93.0
+faces,"Real fly, busiest = top feature",5,0.3,16,37.0
+faces,"Real fly, random channel order",5,0.3,16,38.0
+faces,Shuffled fly,5,0.3,16,49.0
+faces,Even wiring,5,0.3,16,37.0
+faces,"Features only, no fly layer",5,0.3,16,59.0
+faces,"Real fly, busiest = top feature",5,0.5,16,26.0
+faces,"Real fly, random channel order",5,0.5,16,20.0
+faces,Shuffled fly,5,0.5,16,31.0
+faces,Even wiring,5,0.5,16,22.0
+faces,"Features only, no fly layer",5,0.5,16,23.0
+faces,"Real fly, busiest = top feature",1,0.0,17,48.889
+faces,"Real fly, random channel order",1,0.0,17,41.667
+faces,Shuffled fly,1,0.0,17,50.556
+faces,Even wiring,1,0.0,17,42.778
+faces,"Features only, no fly layer",1,0.0,17,57.778
+faces,"Real fly, busiest = top feature",1,0.3,17,27.222
+faces,"Real fly, random channel order",1,0.3,17,16.111
+faces,Shuffled fly,1,0.3,17,26.111
+faces,Even wiring,1,0.3,17,15.556
+faces,"Features only, no fly layer",1,0.3,17,33.889
+faces,"Real fly, busiest = top feature",1,0.5,17,16.667
+faces,"Real fly, random channel order",1,0.5,17,7.778
+faces,Shuffled fly,1,0.5,17,18.889
+faces,Even wiring,1,0.5,17,11.667
+faces,"Features only, no fly layer",1,0.5,17,32.778
+faces,"Real fly, busiest = top feature",2,0.0,17,70.0
+faces,"Real fly, random channel order",2,0.0,17,62.5
+faces,Shuffled fly,2,0.0,17,68.75
+faces,Even wiring,2,0.0,17,63.75
+faces,"Features only, no fly layer",2,0.0,17,71.25
+faces,"Real fly, busiest = top feature",2,0.3,17,29.375
+faces,"Real fly, random channel order",2,0.3,17,23.75
+faces,Shuffled fly,2,0.3,17,30.625
+faces,Even wiring,2,0.3,17,25.625
+faces,"Features only, no fly layer",2,0.3,17,46.25
+faces,"Real fly, busiest = top feature",2,0.5,17,19.375
+faces,"Real fly, random channel order",2,0.5,17,17.5
+faces,Shuffled fly,2,0.5,17,18.125
+faces,Even wiring,2,0.5,17,20.625
+faces,"Features only, no fly layer",2,0.5,17,30.625
+faces,"Real fly, busiest = top feature",3,0.0,17,76.429
+faces,"Real fly, random channel order",3,0.0,17,71.429
+faces,Shuffled fly,3,0.0,17,76.429
+faces,Even wiring,3,0.0,17,69.286
+faces,"Features only, no fly layer",3,0.0,17,76.429
+faces,"Real fly, busiest = top feature",3,0.3,17,32.143
+faces,"Real fly, random channel order",3,0.3,17,27.857
+faces,Shuffled fly,3,0.3,17,36.429
+faces,Even wiring,3,0.3,17,32.143
+faces,"Features only, no fly layer",3,0.3,17,44.286
+faces,"Real fly, busiest = top feature",3,0.5,17,22.143
+faces,"Real fly, random channel order",3,0.5,17,17.857
+faces,Shuffled fly,3,0.5,17,23.571
+faces,Even wiring,3,0.5,17,20.714
+faces,"Features only, no fly layer",3,0.5,17,27.143
+faces,"Real fly, busiest = top feature",5,0.0,17,83.0
+faces,"Real fly, random channel order",5,0.0,17,76.0
+faces,Shuffled fly,5,0.0,17,88.0
+faces,Even wiring,5,0.0,17,73.0
+faces,"Features only, no fly layer",5,0.0,17,91.0
+faces,"Real fly, busiest = top feature",5,0.3,17,32.0
+faces,"Real fly, random channel order",5,0.3,17,31.0
+faces,Shuffled fly,5,0.3,17,41.0
+faces,Even wiring,5,0.3,17,39.0
+faces,"Features only, no fly layer",5,0.3,17,57.0
+faces,"Real fly, busiest = top feature",5,0.5,17,22.0
+faces,"Real fly, random channel order",5,0.5,17,21.0
+faces,Shuffled fly,5,0.5,17,30.0
+faces,Even wiring,5,0.5,17,23.0
+faces,"Features only, no fly layer",5,0.5,17,32.0
+faces,"Real fly, busiest = top feature",1,0.0,18,45.0
+faces,"Real fly, random channel order",1,0.0,18,50.0
+faces,Shuffled fly,1,0.0,18,50.0
+faces,Even wiring,1,0.0,18,47.222
+faces,"Features only, no fly layer",1,0.0,18,56.667
+faces,"Real fly, busiest = top feature",1,0.3,18,22.778
+faces,"Real fly, random channel order",1,0.3,18,18.889
+faces,Shuffled fly,1,0.3,18,23.333
+faces,Even wiring,1,0.3,18,25.0
+faces,"Features only, no fly layer",1,0.3,18,42.778
+faces,"Real fly, busiest = top feature",1,0.5,18,16.667
+faces,"Real fly, random channel order",1,0.5,18,13.889
+faces,Shuffled fly,1,0.5,18,15.0
+faces,Even wiring,1,0.5,18,15.0
+faces,"Features only, no fly layer",1,0.5,18,28.889
+faces,"Real fly, busiest = top feature",2,0.0,18,57.5
+faces,"Real fly, random channel order",2,0.0,18,57.5
+faces,Shuffled fly,2,0.0,18,55.625
+faces,Even wiring,2,0.0,18,58.75
+faces,"Features only, no fly layer",2,0.0,18,67.5
+faces,"Real fly, busiest = top feature",2,0.3,18,30.625
+faces,"Real fly, random channel order",2,0.3,18,21.25
+faces,Shuffled fly,2,0.3,18,23.75
+faces,Even wiring,2,0.3,18,34.375
+faces,"Features only, no fly layer",2,0.3,18,52.5
+faces,"Real fly, busiest = top feature",2,0.5,18,24.375
+faces,"Real fly, random channel order",2,0.5,18,16.875
+faces,Shuffled fly,2,0.5,18,19.375
+faces,Even wiring,2,0.5,18,20.0
+faces,"Features only, no fly layer",2,0.5,18,36.25
+faces,"Real fly, busiest = top feature",3,0.0,18,73.571
+faces,"Real fly, random channel order",3,0.0,18,72.143
+faces,Shuffled fly,3,0.0,18,75.0
+faces,Even wiring,3,0.0,18,76.429
+faces,"Features only, no fly layer",3,0.0,18,75.0
+faces,"Real fly, busiest = top feature",3,0.3,18,28.571
+faces,"Real fly, random channel order",3,0.3,18,30.0
+faces,Shuffled fly,3,0.3,18,30.714
+faces,Even wiring,3,0.3,18,34.286
+faces,"Features only, no fly layer",3,0.3,18,50.714
+faces,"Real fly, busiest = top feature",3,0.5,18,23.571
+faces,"Real fly, random channel order",3,0.5,18,21.429
+faces,Shuffled fly,3,0.5,18,22.143
+faces,Even wiring,3,0.5,18,20.0
+faces,"Features only, no fly layer",3,0.5,18,30.0
+faces,"Real fly, busiest = top feature",5,0.0,18,78.0
+faces,"Real fly, random channel order",5,0.0,18,78.0
+faces,Shuffled fly,5,0.0,18,76.0
+faces,Even wiring,5,0.0,18,78.0
+faces,"Features only, no fly layer",5,0.0,18,86.0
+faces,"Real fly, busiest = top feature",5,0.3,18,36.0
+faces,"Real fly, random channel order",5,0.3,18,34.0
+faces,Shuffled fly,5,0.3,18,33.0
+faces,Even wiring,5,0.3,18,29.0
+faces,"Features only, no fly layer",5,0.3,18,61.0
+faces,"Real fly, busiest = top feature",5,0.5,18,32.0
+faces,"Real fly, random channel order",5,0.5,18,20.0
+faces,Shuffled fly,5,0.5,18,28.0
+faces,Even wiring,5,0.5,18,22.0
+faces,"Features only, no fly layer",5,0.5,18,37.0
+faces,"Real fly, busiest = top feature",1,0.0,19,58.333
+faces,"Real fly, random channel order",1,0.0,19,50.0
+faces,Shuffled fly,1,0.0,19,58.333
+faces,Even wiring,1,0.0,19,53.333
+faces,"Features only, no fly layer",1,0.0,19,61.111
+faces,"Real fly, busiest = top feature",1,0.3,19,26.667
+faces,"Real fly, random channel order",1,0.3,19,23.889
+faces,Shuffled fly,1,0.3,19,20.0
+faces,Even wiring,1,0.3,19,26.111
+faces,"Features only, no fly layer",1,0.3,19,28.889
+faces,"Real fly, busiest = top feature",1,0.5,19,19.444
+faces,"Real fly, random channel order",1,0.5,19,14.444
+faces,Shuffled fly,1,0.5,19,15.0
+faces,Even wiring,1,0.5,19,16.111
+faces,"Features only, no fly layer",1,0.5,19,16.667
+faces,"Real fly, busiest = top feature",2,0.0,19,69.375
+faces,"Real fly, random channel order",2,0.0,19,68.125
+faces,Shuffled fly,2,0.0,19,70.0
+faces,Even wiring,2,0.0,19,70.625
+faces,"Features only, no fly layer",2,0.0,19,73.125
+faces,"Real fly, busiest = top feature",2,0.3,19,36.875
+faces,"Real fly, random channel order",2,0.3,19,29.375
+faces,Shuffled fly,2,0.3,19,24.375
+faces,Even wiring,2,0.3,19,30.0
+faces,"Features only, no fly layer",2,0.3,19,45.625
+faces,"Real fly, busiest = top feature",2,0.5,19,22.5
+faces,"Real fly, random channel order",2,0.5,19,15.0
+faces,Shuffled fly,2,0.5,19,15.625
+faces,Even wiring,2,0.5,19,16.875
+faces,"Features only, no fly layer",2,0.5,19,28.75
+faces,"Real fly, busiest = top feature",3,0.0,19,77.143
+faces,"Real fly, random channel order",3,0.0,19,75.0
+faces,Shuffled fly,3,0.0,19,77.143
+faces,Even wiring,3,0.0,19,73.571
+faces,"Features only, no fly layer",3,0.0,19,85.0
+faces,"Real fly, busiest = top feature",3,0.3,19,37.857
+faces,"Real fly, random channel order",3,0.3,19,28.571
+faces,Shuffled fly,3,0.3,19,30.0
+faces,Even wiring,3,0.3,19,34.286
+faces,"Features only, no fly layer",3,0.3,19,55.714
+faces,"Real fly, busiest = top feature",3,0.5,19,24.286
+faces,"Real fly, random channel order",3,0.5,19,23.571
+faces,Shuffled fly,3,0.5,19,18.571
+faces,Even wiring,3,0.5,19,22.857
+faces,"Features only, no fly layer",3,0.5,19,30.0
+faces,"Real fly, busiest = top feature",5,0.0,19,86.0
+faces,"Real fly, random channel order",5,0.0,19,83.0
+faces,Shuffled fly,5,0.0,19,85.0
+faces,Even wiring,5,0.0,19,86.0
+faces,"Features only, no fly layer",5,0.0,19,90.0
+faces,"Real fly, busiest = top feature",5,0.3,19,37.0
+faces,"Real fly, random channel order",5,0.3,19,30.0
+faces,Shuffled fly,5,0.3,19,27.0
+faces,Even wiring,5,0.3,19,35.0
+faces,"Features only, no fly layer",5,0.3,19,67.0
+faces,"Real fly, busiest = top feature",5,0.5,19,21.0
+faces,"Real fly, random channel order",5,0.5,19,21.0
+faces,Shuffled fly,5,0.5,19,22.0
+faces,Even wiring,5,0.5,19,24.0
+faces,"Features only, no fly layer",5,0.5,19,31.0

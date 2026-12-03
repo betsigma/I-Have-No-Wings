@@ -1,0 +1,15 @@
+# raw downloads (too big for GitHub; see README for how to get them)
+data/
+door_data/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# drafts, notes and screenshots
+*.docx
+*.pdf
+Figures chart*.png
+Figures widget*.png
+test_load.py
+left_results.txt
